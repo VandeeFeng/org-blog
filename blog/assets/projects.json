@@ -1,6 +1,6 @@
 [
   {
-    "description": "Phi",
+    "description": "phi - CLI coding agent starter kit & agent harness",
     "language": "Rust",
     "name": "phi",
     "owner": "VandeeFeng",
@@ -9,7 +9,7 @@
     "url": "https://github.com/VandeeFeng/phi"
   },
   {
-    "description": "A list view of  karakeep public list.",
+    "description": "A list view of  karakeep public list just like  curius.",
     "language": "TypeScript",
     "name": "karacat",
     "owner": "VandeeFeng",
@@ -32,7 +32,7 @@
     "name": "pi-memory-md",
     "owner": "VandeeFeng",
     "repo": "pi-memory-md",
-    "stars": 66,
+    "stars": 65,
     "url": "https://github.com/VandeeFeng/pi-memory-md"
   },
   {
