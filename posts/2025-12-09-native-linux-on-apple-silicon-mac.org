@@ -61,6 +61,8 @@ DM 我选择的是 [[https://github.com/coastalwhite/lemurs][Lemurs]] 也是因�
 
 保险起见，在 ~/etc/lemurs/config.toml~ 里加上 ~include_tty_shell = true~ ，这样有时候 Wayland 出现问题方便直接调试。
 
+Lemurs 现在维护不是很频繁了，[[https://github.com/coastalwhite/lemurs/issues/257][coastalwhite/lemurs#257]] 这个问题也很烦。换成了 [[https://codeberg.org/fairyglade/ly][Ly]] --2026-12-04
+
 ** App launcher
 [[https://codeberg.org/dnkl/fuzzel][dnkl/fuzzel]]
 
