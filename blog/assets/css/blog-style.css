@@ -143,6 +143,12 @@ footer img {
   width: auto;
 }
 
+footer .Not-By-AI {
+  display: inline-block;
+  height: auto;
+  margin-top: 0.5rem;
+}
+
 mark {
   background-color: #b58900;
   color: #fdf6e3;
