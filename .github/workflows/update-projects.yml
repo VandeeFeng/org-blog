@@ -21,14 +21,13 @@ jobs:
         run: |
           REPOS=(
             "VandeeFeng/phi"
-            "VandeeFeng/karacat"
             "VandeeFeng/gitmemos"
             "VandeeFeng/pi-memory-md"
             "VandeeFeng/C-blorg"
             "VandeeFeng/smart-cmd"
             "VandeeFeng/promptheus"
             "VandeeFeng/Emacs-Hoarder"
-            "VandeeFeng/org-hover"
+            "VandeeFeng/karacat"
             "VandeeFeng/bili-tui"
           )
 

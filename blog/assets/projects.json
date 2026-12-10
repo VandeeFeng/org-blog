@@ -72,15 +72,6 @@
     "url": "https://github.com/VandeeFeng/Emacs-Hoarder"
   },
   {
-    "description": "provides hover preview functionality for org links.",
-    "language": "Emacs Lisp",
-    "name": "org-hover",
-    "owner": "VandeeFeng",
-    "repo": "org-hover",
-    "stars": 0,
-    "url": "https://github.com/VandeeFeng/org-hover"
-  },
-  {
     "description": "A tiny bilibili TUI client without AD and algorithm",
     "language": "Rust",
     "name": "bili-tui",
