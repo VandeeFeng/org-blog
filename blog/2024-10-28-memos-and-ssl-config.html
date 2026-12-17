@@ -49,25 +49,25 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orga6fdd31">起因</a></li>
-<li><a href="#org48691ab">Memos</a></li>
-<li><a href="#orgcf5a4c0">SSL</a></li>
-<li><a href="#orgc2a8921">Memos 自定义</a>
+<li><a href="#orgad55343">起因</a></li>
+<li><a href="#org2b38c8c">Memos</a></li>
+<li><a href="#orga181696">SSL</a></li>
+<li><a href="#orgc0ff2a1">Memos 自定义</a>
 <ul>
-<li><a href="#org4670085">自定义 css 和 JavaScript</a></li>
-<li><a href="#orga7c513c">Memos.top</a></li>
+<li><a href="#org25575d0">自定义 css 和 JavaScript</a></li>
+<li><a href="#org50f3a34">Memos.top</a></li>
 </ul>
 </li>
-<li><a href="#org68225dd">小结</a></li>
+<li><a href="#org362725c">小结</a></li>
 </ul>
 </div>
 </nav>
 <p>
 记录一下 VPS 配置 Memos 和 SSL 证书的配置。当作朋友圈和备忘录，Memos 还是值得玩玩的。
 </p>
-<div id="outline-container-orga6fdd31" class="outline-2">
-<h2 id="orga6fdd31">起因</h2>
-<div class="outline-text-2" id="text-orga6fdd31">
+<div id="outline-container-orgad55343" class="outline-2">
+<h2 id="orgad55343">起因</h2>
+<div class="outline-text-2" id="text-orgad55343">
 <p>
 前几天，用 <a href="https://github.com/ccbikai/BroadcastChannel">ccbikai/BroadcastChannel</a> 在 Vercel 上部署着玩了一下，用来做极简朋友圈其实效果真的很不错了，但有个问题就是备份和导出。由于这个项目是利用 Telegram Channel 的发布来同步到页面，Telegram 的数据管理就有点麻烦了。
 </p>
@@ -85,9 +85,9 @@
 </p>
 </div>
 </div>
-<div id="outline-container-org48691ab" class="outline-2">
-<h2 id="org48691ab">Memos</h2>
-<div class="outline-text-2" id="text-org48691ab">
+<div id="outline-container-org2b38c8c" class="outline-2">
+<h2 id="org2b38c8c">Memos</h2>
+<div class="outline-text-2" id="text-org2b38c8c">
 <p>
 几个版本的主要特色：
 </p>
@@ -155,9 +155,9 @@ sudo nginx -t <span style="color: #787878;"># </span><span style="color: #787878
 </div>
 </div>
 </div>
-<div id="outline-container-orgcf5a4c0" class="outline-2">
-<h2 id="orgcf5a4c0">SSL</h2>
-<div class="outline-text-2" id="text-orgcf5a4c0">
+<div id="outline-container-orga181696" class="outline-2">
+<h2 id="orga181696">SSL</h2>
+<div class="outline-text-2" id="text-orga181696">
 <p>
 在网上找了一大圈，发现一个最简单也最符合现在需求的：<a href="https://certd.docmirror.cn/">Certd</a>，可以在 VPS 上用 docker 部署，一键生成 SSL 证书，还可以定时自动化续签。
 </p>
@@ -261,13 +261,13 @@ sudo apt install certbot python3-certbot-nginx
 </p>
 </div>
 </div>
-<div id="outline-container-orgc2a8921" class="outline-2">
-<h2 id="orgc2a8921">Memos 自定义</h2>
-<div class="outline-text-2" id="text-orgc2a8921">
+<div id="outline-container-orgc0ff2a1" class="outline-2">
+<h2 id="orgc0ff2a1">Memos 自定义</h2>
+<div class="outline-text-2" id="text-orgc0ff2a1">
 </div>
-<div id="outline-container-org4670085" class="outline-3">
-<h3 id="org4670085">自定义 css 和 JavaScript</h3>
-<div class="outline-text-3" id="text-org4670085">
+<div id="outline-container-org25575d0" class="outline-3">
+<h3 id="org25575d0">自定义 css 和 JavaScript</h3>
+<div class="outline-text-3" id="text-org25575d0">
 <p>
 适用 0.20.X 以上版本
 </p>
@@ -288,9 +288,9 @@ sudo apt install certbot python3-certbot-nginx
 </div>
 </div>
 </div>
-<div id="outline-container-orga7c513c" class="outline-3">
-<h3 id="orga7c513c">Memos.top</h3>
-<div class="outline-text-3" id="text-orga7c513c">
+<div id="outline-container-org50f3a34" class="outline-3">
+<h3 id="org50f3a34">Memos.top</h3>
+<div class="outline-text-3" id="text-org50f3a34">
 <p>
 <a href="https://github.com/eallion/memos.top">eallion/memos.top</a> 这个项目利用 Memos 的 API 获取数据，生成静态页面。设置很简单，作者默认的设计也挺简洁的，CSS 可以自己修改。
 </p>
@@ -308,13 +308,13 @@ sudo apt install certbot python3-certbot-nginx
 </p>
 
 
-<figure id="orgdec331c">
+<figure id="org8fc2494">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/memos.png" class="img" width="60%" height="60%">
 
 </figure>
 
 
-<figure id="org6ae0c34">
+<figure id="orge756559">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/memo-web.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -325,9 +325,9 @@ Memos 的 0.22.4 版本在 explore 页面支持搜索和标签统计，Memos.top
 </div>
 </div>
 </div>
-<div id="outline-container-org68225dd" class="outline-2">
-<h2 id="org68225dd">小结</h2>
-<div class="outline-text-2" id="text-org68225dd">
+<div id="outline-container-org362725c" class="outline-2">
+<h2 id="org362725c">小结</h2>
+<div class="outline-text-2" id="text-org362725c">
 <p>
 记录是存在的一种最简单的证明，某种意义上，如果在一个体系或者规则里没有留下痕迹，那么就是不存在的。历史是过往，更是现时的延展，所有的过往，都构成了自己此刻的一部分。一个没有历史的国家也很难有未来。
 </p>
@@ -362,6 +362,7 @@ Source：  <a href="https://mp.weixin.qq.com/s/1Lz276s_RjdaSN3NXOIuHw">模仿、
             © 2022-<script>document.write(new Date().getFullYear())</script> Vandee. All rights reserved.
          </p>
         <div class="social-links"></div>
+       <a href="https://notbyai.fyi/"><img class="Not-By-AI" src="assets/Written-By-Human-Not-By-AI-Badge-white.svg" alt="Written by humans, not by AI"></a>
       </footer>
 
       <a href="#top" aria-label="go to top" title="Go to Top (Alt + G)"

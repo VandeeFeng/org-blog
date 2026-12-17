@@ -49,33 +49,33 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org026b206">Intro</a></li>
-<li><a href="#org5de40d7">Manual</a>
+<li><a href="#org598d03d">Intro</a></li>
+<li><a href="#org957f5df">Manual</a>
 <ul>
-<li><a href="#org390f1a2">Prerequisites</a></li>
-<li><a href="#orga3191ea">PKM</a>
+<li><a href="#orgda85cfd">Prerequisites</a></li>
+<li><a href="#org76bb7be">PKM</a>
 <ul>
-<li><a href="#org641e37c">Principles</a></li>
-<li><a href="#orge01fa11">Methods</a></li>
+<li><a href="#org5850973">Principles</a></li>
+<li><a href="#orgec61b46">Methods</a></li>
 </ul>
 </li>
-<li><a href="#orgd4d46b3">PKM with LLM</a>
+<li><a href="#org33d3628">PKM with LLM</a>
 <ul>
-<li><a href="#org91b8feb">Intro</a></li>
-<li><a href="#orgfd7270d">Local LLM</a></li>
-<li><a href="#org3c87a4a">LLM in Emacs</a></li>
+<li><a href="#org2c17b19">Intro</a></li>
+<li><a href="#orgd2e9446">Local LLM</a></li>
+<li><a href="#org4b0a665">LLM in Emacs</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a href="#orgd3f369d">ChangeLog</a></li>
-<li><a href="#orga0618ed">Thanks</a></li>
+<li><a href="#orga63e5db">ChangeLog</a></li>
+<li><a href="#orgb4c3b69">Thanks</a></li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-org026b206" class="outline-2">
-<h2 id="org026b206">Intro</h2>
-<div class="outline-text-2" id="text-org026b206">
+<div id="outline-container-org598d03d" class="outline-2">
+<h2 id="org598d03d">Intro</h2>
+<div class="outline-text-2" id="text-org598d03d">
 <blockquote>
 <p>
 For me, taking notes helps make sure that I’m really thinking hard about what’s in there. If I disagree with the book, sometimes it takes a long time to read the books because I’m writing so much in the margin. <a href="https://youtu.be/eTFy8RnUkoU?t=11">Bill Gates</a>
@@ -115,9 +115,9 @@ For me, taking notes helps make sure that I’m really thinking hard about what�
 </p>
 </div>
 </div>
-<div id="outline-container-org5de40d7" class="outline-2">
-<h2 id="org5de40d7">Manual</h2>
-<div class="outline-text-2" id="text-org5de40d7">
+<div id="outline-container-org957f5df" class="outline-2">
+<h2 id="org957f5df">Manual</h2>
+<div class="outline-text-2" id="text-org957f5df">
 <p>
 这是一个以 <a href="https://zh.wikipedia.org/wiki/Emacs">Emacs</a> 为基础编辑器、文件管理的Org-mode本地笔记PKM。
 </p>
@@ -136,9 +136,9 @@ For me, taking notes helps make sure that I’m really thinking hard about what�
 <li>PKM-with-LLM：PKM和大语言模型结合的使用</li>
 </ul>
 </div>
-<div id="outline-container-org390f1a2" class="outline-3">
-<h3 id="org390f1a2">Prerequisites</h3>
-<div class="outline-text-3" id="text-org390f1a2">
+<div id="outline-container-orgda85cfd" class="outline-3">
+<h3 id="orgda85cfd">Prerequisites</h3>
+<div class="outline-text-3" id="text-orgda85cfd">
 <p>
 Start with：<a href="https://git-scm.com/download">Git</a>，<a href="https://www.gnu.org/software/emacs/">GNU Emacs</a> ,<a href="https://orgmode.org/">Org mode for GNU Emacs</a>，<a href="https://github.com/protesilaos/denote">denote</a>。
 </p>
@@ -202,15 +202,15 @@ Start with：<a href="https://git-scm.com/download">Git</a>，<a href="https://w
 </p>
 
 
-<figure id="org59e35ee">
+<figure id="org2164bd3">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/new-emacs3.png" class="img" width="50%" height="50%">
 
 </figure>
 </div>
 </div>
-<div id="outline-container-orga3191ea" class="outline-3">
-<h3 id="orga3191ea">PKM</h3>
-<div class="outline-text-3" id="text-orga3191ea">
+<div id="outline-container-org76bb7be" class="outline-3">
+<h3 id="org76bb7be">PKM</h3>
+<div class="outline-text-3" id="text-org76bb7be">
 <p>
 整体的笔记文件管理结构，还是<a href="https://publish.obsidian.md/chinesehelp/01+2021%E6%96%B0%E6%95%99%E7%A8%8B/ACCESS%E7%AC%94%E8%AE%B0%E6%B3%95">ACCESS</a>，可以选择不用。有文件夹和没有文件夹是两种不同的管理模式，例如ob和Logseq。这个手册里更主要的是分享我在构建PKM的过程中迭代的一些原则和方法，以供参考，形成、巩固自己的方法才是这个手册真正的目的，remember：有形易于无形。具体可以参看：<a href="https://dg.vandee.art/Atlas/MOC/%C2%A7Vandee%E7%9A%84PKM">§Vandee的PKM</a>
 </p>
@@ -228,7 +228,7 @@ Januarys用来记录每天的日志，作为简单明了的回顾和展开。如
 </p>
 
 
-<figure id="org277bb09">
+<figure id="orgc2cbee3">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/January.gif" class="img" width="50%" height="50%">
 
 </figure>
@@ -261,9 +261,9 @@ Stay foolish，stay simple。
 本地笔记没有在线笔记软件方便的地方就是多端同步与预览。我的本地笔记已经上传到了GitHub仓库，通过Git同步。临时需要修改的直接在GitHub仓库里就修改了。预览方面，我的笔记输出到了 <a href="https://wiki.vandee.art">Vandee — Wiki</a>
 </p>
 </div>
-<div id="outline-container-org641e37c" class="outline-4">
-<h4 id="org641e37c">Principles</h4>
-<div class="outline-text-4" id="text-org641e37c">
+<div id="outline-container-org5850973" class="outline-4">
+<h4 id="org5850973">Principles</h4>
+<div class="outline-text-4" id="text-org5850973">
 <ul class="org-ul">
 <li><a href="https://dg.vandee.art/Cards/%E4%B8%80%E4%B8%AA%E8%89%AF%E5%A5%BD%E7%9A%84%E7%9F%A5%E8%AF%86%E5%BE%AA%E7%8E%AF%E7%B3%BB%E7%BB%9F%EF%BC%8C%E5%BA%94%E8%AF%A5%E6%9C%89%E4%BC%98%E7%A7%80%E7%9A%84%E6%A3%80%E7%B4%A2%E9%80%BB%E8%BE%91">一个良好的知识循环系统，应该有优秀的检索逻辑</a></li>
 <li><a href="https://dg.vandee.art/Cards/%E7%AC%94%E8%AE%B0%E6%98%AF%E6%80%9D%E7%BB%B4%E7%9A%84%E5%91%88%E7%8E%B0%EF%BC%8C%E5%AE%83%E5%BA%94%E8%AF%A5%E6%98%AF%E7%9F%A2%E9%87%8F%E7%9A%84">笔记是思维的呈现，它应该是矢量的</a>，当然也是<a href="https://notes.andymatuschak.org/zNUaiGAXp21eorsER1Jm9yU">原子化</a>的</li>
@@ -301,9 +301,9 @@ Stay foolish，stay simple。
 </blockquote>
 </div>
 </div>
-<div id="outline-container-orge01fa11" class="outline-4">
-<h4 id="orge01fa11">Methods</h4>
-<div class="outline-text-4" id="text-orge01fa11">
+<div id="outline-container-orgec61b46" class="outline-4">
+<h4 id="orgec61b46">Methods</h4>
+<div class="outline-text-4" id="text-orgec61b46">
 <p>
 在最开始需要构建的关键体系就是检索的逻辑。
 </p>
@@ -338,14 +338,14 @@ Emacs，org-roam，模板创建Daily和note：
 </p>
 
 
-<figure id="orgf1e7b2f">
+<figure id="org5f125f6">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/org-roam.gif" class="img" width="50%" height="50%">
 
 </figure>
 </div>
 <ul class="org-ul">
-<li><a id="org70626a0"></a>双链（反链）<br>
-<div class="outline-text-5" id="text-org70626a0">
+<li><a id="orgd555ef3"></a>双链（反链）<br>
+<div class="outline-text-5" id="text-orgd555ef3">
 <p>
 2025-11-16 added
 </p>
@@ -400,8 +400,8 @@ The search is performed using `rgrep` for the specific pattern
 </p>
 </div>
 </li>
-<li><a id="org7b3b4d0"></a>denote<br>
-<div class="outline-text-5" id="text-org7b3b4d0">
+<li><a id="org4b5044f"></a>denote<br>
+<div class="outline-text-5" id="text-org4b5044f">
 <p>
 2025-06-28 added
 </p>
@@ -440,8 +440,8 @@ Ref:
 </ul>
 </div>
 </li>
-<li><a id="org42b6944"></a>Org-tag<br>
-<div class="outline-text-5" id="text-org42b6944">
+<li><a id="orgf0bd95b"></a>Org-tag<br>
+<div class="outline-text-5" id="text-orgf0bd95b">
 <p>
 org里的标签功能也很全面，支持多个分组，可以自动补全，还支持自定义标签的快捷键。这很好的保证了之前所说的 <b>标签的统一性</b> ，大小写或者单复数不统一会很麻烦。
 </p>
@@ -569,8 +569,8 @@ Ref:
 </ul>
 </div>
 </li>
-<li><a id="org0f2e8a9"></a>Org-agenda<br>
-<div class="outline-text-5" id="text-org0f2e8a9">
+<li><a id="org4ac6a4f"></a>Org-agenda<br>
+<div class="outline-text-5" id="text-org4ac6a4f">
 <p>
 最开始是不打算用org-agenda的，因为没有太多TODO要去管理。用 <code>#TODO</code> 来标注TODO搜索也并不麻烦。但是考虑到时间久了，agenda也可以通过标注时间戳来回顾非TODO项，还是启用了。和org-roam配合，可以很清晰的回顾一个星期内重要的笔记。以后需要清除掉这些时间戳也很方便，一个正则搞定。
 </p>
@@ -599,14 +599,14 @@ Ref:
 这是现在的样子：
 </p>
 
-<figure id="org200c246">
+<figure id="org81d1eab">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/%E6%88%AA%E5%B1%8F2024-06-15%2011.28.09.png" class="img" width="50%" height="50%">
 
 </figure>
 </div>
 </li>
-<li><a id="org585092a"></a>TODOs<br>
-<div class="outline-text-5" id="text-org585092a">
+<li><a id="org72920f7"></a>TODOs<br>
+<div class="outline-text-5" id="text-org72920f7">
 <ul class="org-ul">
 <li><p>
 你可以通过在TODO项目下新建一个大纲树，并在子树上标记子任务来实现这个功能。为了能对已经完成的任务有个大致的了解，你可以在标题的任何地方插入 <code>[/]</code> 或者 <code>[%]</code> 。当每个子任务的状态变化时，或者当你在标记上按 C-c C-c时，这些标记状态也会随之更新。
@@ -719,8 +719,8 @@ Ref：
 </ul>
 </div>
 </li>
-<li><a id="orgdabec35"></a>Org-capture<br>
-<div class="outline-text-5" id="text-orgdabec35">
+<li><a id="orgb3a13e7"></a>Org-capture<br>
+<div class="outline-text-5" id="text-orgb3a13e7">
 <p>
 <a href="https://orgmode.org/manual/Capture.html">Org-capture</a> 是org-mode做笔记比较核心的功能，结合capture-templates可以在不离开当前buffer的情况下，快速记录、捕捉特定的内容到特定的文件和位置。加上时间戳还可以在agenda里以时间线回顾。
 </p>
@@ -823,14 +823,14 @@ Ref：
 </ul>
 </div>
 </li>
-<li><a id="orgebec483"></a>Org-roam<br>
-<div class="outline-text-5" id="text-orgebec483">
+<li><a id="orgc6e28bf"></a>Org-roam<br>
+<div class="outline-text-5" id="text-orgc6e28bf">
 <p>
 <a href="https://www.orgroam.com/">Org-roam</a> 是 Emacs的一个包，可以简单的实现双链，通过org-roam-ui直观的预览。
 </p>
 
 
-<figure id="org094ed4b">
+<figure id="org51e86e5">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/org-roam-ui-2024-05-22%2013.31.40.png" class="img" width="50%" height="50%">
 
 </figure>
@@ -946,8 +946,8 @@ Ref：
 </ul>
 </div>
 </li>
-<li><a id="org21e83df"></a>Org-export<br>
-<div class="outline-text-5" id="text-org21e83df">
+<li><a id="org4f4ea24"></a>Org-export<br>
+<div class="outline-text-5" id="text-org4f4ea24">
 <p>
 单独导出成MD、HTML或其他格式，Org-mode里就可以，也可以使用这些<a href="https://orgmode.org/zh-CN/tools.html">工具</a> 。批量导出，由于每个人的排版和格式习惯不同，还是自己用自己熟悉的语言，写几个正则，搞个脚本。
 </p>
@@ -1007,8 +1007,8 @@ Ref：<a href="https://orgmode.org/manual/Exporting.html">Exporting (The Org Man
 </p>
 </div>
 </li>
-<li><a id="org31546cf"></a>Org with Zotero<br>
-<div class="outline-text-5" id="text-org31546cf">
+<li><a id="org3ab9d1e"></a>Org with Zotero<br>
+<div class="outline-text-5" id="text-org3ab9d1e">
 <p>
 书和论文的PDF文件，我现在全部放在<a href="https://www.zotero.org/">Zotero</a>。快速复制单个笔记到org-mode也挺简单：
 </p>
@@ -1070,8 +1070,8 @@ Ref：
 </ul>
 </div>
 </li>
-<li><a id="org06d0bb2"></a>Org-mode美化<br>
-<div class="outline-text-5" id="text-org06d0bb2">
+<li><a id="orga9cf95a"></a>Org-mode美化<br>
+<div class="outline-text-5" id="text-orga9cf95a">
 <p>
 我觉得原生的就挺好看，可读性也还好。
 </p>
@@ -1115,8 +1115,8 @@ Ref：
 </div>
 </div>
 </li>
-<li><a id="orga74205c"></a>Org-protocol<br>
-<div class="outline-text-5" id="text-orga74205c">
+<li><a id="org4ddd7df"></a>Org-protocol<br>
+<div class="outline-text-5" id="text-org4ddd7df">
 <p>
 Org-protocol可以在Emacs里更方便的剪藏网页内容，做after reading。也不是必须，多切换一次窗口也还好。
 </p>
@@ -1168,8 +1168,8 @@ Firefox这个反骨仔，经常不适配各种系统。比如不支持mac的appl
 </ul>
 </div>
 </li>
-<li><a id="org1755e97"></a>网页摘录和 after-reading<br>
-<div class="outline-text-5" id="text-org1755e97">
+<li><a id="org48befa8"></a>网页摘录和 after-reading<br>
+<div class="outline-text-5" id="text-org48befa8">
 <p>
 after-reading 转入 hoarder 了：<a href="https://www.vandee.art/blog/2025-07-04-after-reading-emacs-hoarder.html">稍后阅读新方案 Emacs-Hoarder</a> 。<a href="https://github.com/obsidianmd/obsidian-clipper">Obsidian Web Clipper</a> 这个开源的浏览器插件内置一个阅读器，清除网页样式，瞬间清爽，实在太好用了。沉浸式翻译爆雷之后，改用 <a href="https://github.com/Bistutu/FluentRead">流畅阅读 (FluentRead)</a> , <a href="https://github.com/OwO-Network/DeepLX">DeepLX</a> 和 openrouter 免费的 API 日常翻译基本够用了。
 </p>
@@ -1179,7 +1179,7 @@ after-reading 转入 hoarder 了：<a href="https://www.vandee.art/blog/2025-07-
 </p>
 
 
-<figure id="org0c354c1">
+<figure id="org89383e1">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/clip.gif" class="img" width="50%" height="50%">
 
 </figure>
@@ -1195,8 +1195,8 @@ after-reading 转入 hoarder 了：<a href="https://www.vandee.art/blog/2025-07-
 </div>
 </div>
 <ul class="org-ul">
-<li><a id="org289b28d"></a>tools<br>
-<div class="outline-text-6" id="text-org289b28d">
+<li><a id="org65b4b62"></a>tools<br>
+<div class="outline-text-6" id="text-org65b4b62">
 <ul class="org-ul">
 <li><p>
 网站：<a href="https://jina.ai/reader/">https://jina.ai/reader/</a>
@@ -1247,15 +1247,15 @@ Reader does two things:
 </li>
 </ul>
 </li>
-<li><a id="orga9d6f6a"></a>输入法设置<br>
-<div class="outline-text-5" id="text-orga9d6f6a">
+<li><a id="org732690e"></a>输入法设置<br>
+<div class="outline-text-5" id="text-org732690e">
 <p>
 由于使用了evil，如果使用系统的输入法，每次在 <code>:w</code> 保存的时候，需要来回切换中英。推荐两种解决方案：SIS和pyim。
 </p>
 </div>
 <ul class="org-ul">
-<li><a id="orgebb466d"></a>SIS<br>
-<div class="outline-text-6" id="text-orgebb466d">
+<li><a id="org1a8650a"></a>SIS<br>
+<div class="outline-text-6" id="text-org1a8650a">
 <p>
 <a href="https://github.com/laishulu/emacs-smart-input-source">emacs-smart-input-source</a> 是一个可以自动切换输入法的Emacs包。
 </p>
@@ -1297,8 +1297,8 @@ Reader does two things:
 </div>
 </div>
 </li>
-<li><a id="orge71f53a"></a>pyim<br>
-<div class="outline-text-6" id="text-orge71f53a">
+<li><a id="orgf91ea10"></a>pyim<br>
+<div class="outline-text-6" id="text-orgf91ea10">
 <p>
 <a href="https://github.com/tumashu/pyim">pyim</a> 也可以达到相同的效果。只是这个输入法是Emacs内置的。
 </p>
@@ -1384,10 +1384,10 @@ Ref：
 </ul>
 </div>
 </li>
-<li><a id="orgd27a1ee"></a>RIME<br>
-<div class="outline-text-6" id="text-orgd27a1ee">
+<li><a id="org649dc1b"></a>RIME<br>
+<div class="outline-text-6" id="text-org649dc1b">
 
-<figure id="org57fbde5">
+<figure id="org2f796a5">
 <img src="https://pic.vandee.art/images/rime.png" class="img" width="50%" height="50%">
 
 </figure>
@@ -1496,8 +1496,8 @@ bash rime-install iDvel/rime-ice:others/recipes/full
 </li>
 </ul>
 </li>
-<li><a id="org2d56543"></a>Others<br>
-<div class="outline-text-5" id="text-org2d56543">
+<li><a id="orgf064d16"></a>Others<br>
+<div class="outline-text-5" id="text-orgf064d16">
 <ul class="org-ul">
 <li><p>
 Org-remark lets you highlight and annotate text files, websites, EPUB books and Info documentation with using Org mode.
@@ -1589,9 +1589,9 @@ Emacs里的其他笔记相关使用包
 </ul>
 </div>
 </div>
-<div id="outline-container-orgd4d46b3" class="outline-3">
-<h3 id="orgd4d46b3">PKM with LLM</h3>
-<div class="outline-text-3" id="text-orgd4d46b3">
+<div id="outline-container-org33d3628" class="outline-3">
+<h3 id="org33d3628">PKM with LLM</h3>
+<div class="outline-text-3" id="text-org33d3628">
 <p>
 和 AI 相关的整理到了 <a href="https://www.vandee.art/blog/2025-08-02-pkm-manual-combined-ai.html">PKM（个人知识管理）构建手册 - with AI</a> 。
 </p>
@@ -1604,9 +1604,9 @@ AI 的迭代发展用星期来计算我觉得一点也不夸张。从 function t
 所以我现在的 PKM 和 AI 的结合一直很浅。有了 AI 之后也没有觉得有太多地方必须需要它的参与，最有帮助的还是启发式的讨论，帮我提出更多的问题。
 </p>
 </div>
-<div id="outline-container-org91b8feb" class="outline-4">
-<h4 id="org91b8feb">Intro</h4>
-<div class="outline-text-4" id="text-org91b8feb">
+<div id="outline-container-org2c17b19" class="outline-4">
+<h4 id="org2c17b19">Intro</h4>
+<div class="outline-text-4" id="text-org2c17b19">
 <p>
 关于 RAG 和各类知识文档管理聚合项目，我目前的想法是，如果没有成千上万的笔记，或者专业学习和科研，普通的 tag + 关键字检索 足够用了，有了适合自己的笔记管理方法，AI 的检索其实不那么必须。再一个，我个人还是习惯自己完成最原始的笔记，AI 帮助我发散思考，而不是生成笔记。
 </p>
@@ -1628,15 +1628,15 @@ AI 的迭代发展用星期来计算我觉得一点也不夸张。从 function t
 </p>
 
 
-<figure id="org71013c4">
+<figure id="orgcdb989d">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/PixPin_2024-10-09_11-08-41.png" class="img" width="50%" height="50%">
 
 </figure>
 </div>
 </div>
-<div id="outline-container-orgfd7270d" class="outline-4">
-<h4 id="orgfd7270d">Local LLM</h4>
-<div class="outline-text-4" id="text-orgfd7270d">
+<div id="outline-container-orgd2e9446" class="outline-4">
+<h4 id="orgd2e9446">Local LLM</h4>
+<div class="outline-text-4" id="text-orgd2e9446">
 <p>
 <a href="https://sleepingrobots.com/dreams/stop-using-ollama/">Friends Don't Let Friends Use Ollama | Sleeping Robots</a>
 </p>
@@ -1654,9 +1654,9 @@ AI 的迭代发展用星期来计算我觉得一点也不夸张。从 function t
 </p>
 </div>
 </div>
-<div id="outline-container-org3c87a4a" class="outline-4">
-<h4 id="org3c87a4a">LLM in Emacs</h4>
-<div class="outline-text-4" id="text-org3c87a4a">
+<div id="outline-container-org4b0a665" class="outline-4">
+<h4 id="org4b0a665">LLM in Emacs</h4>
+<div class="outline-text-4" id="text-org4b0a665">
 <p>
 <a href="https://github.com/xenodium/agent-shell">xenodium/agent-shell</a> 用过一段时间，在 Emacs 里挺好用。在 Emacs 里，主要是为了把代码定位之后发送给 agent。
 </p>
@@ -1670,8 +1670,8 @@ AI 的迭代发展用星期来计算我觉得一点也不夸张。从 function t
 </p>
 </div>
 <ul class="org-ul">
-<li><a id="org8b173ad"></a>Aider<br>
-<div class="outline-text-5" id="text-org8b173ad">
+<li><a id="org597fede"></a>Aider<br>
+<div class="outline-text-5" id="text-org597fede">
 <p>
 <a href="https://github.com/Aider-AI/aider">Aider</a> 最近挺火的一个 CLI AI 助手，GitHub 20.3K Star. 在 Emacs 有 <a href="https://github.com/tninja/aider.el">aider.el</a> 、<a href="https://github.com/MatthewZMD/aidermacs">aidermacs</a> 。
 </p>
@@ -1685,14 +1685,14 @@ Ref：<a href="https://emacs-china.org/t/ai-aider-emacs-aider-el/28064/15">抛�
 </p>
 </div>
 </li>
-<li><a id="org8ebbe0e"></a>gptel<br>
-<div class="outline-text-5" id="text-org8ebbe0e">
+<li><a id="org8352748"></a>gptel<br>
+<div class="outline-text-5" id="text-org8352748">
 <p>
 <a href="https://github.com/karthink/gptel">gptel: A simple LLM client for Emacs</a> 是 Emacs 的一个包，可以在 Emacs 里直接和 LLM 对话，目前在用。
 </p>
 
 
-<figure id="org6f19818">
+<figure id="orgd18c05d">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/ollama-emacs.gif" class="img" width="50%" height="50%">
 
 </figure>
@@ -1702,7 +1702,7 @@ Ref：<a href="https://emacs-china.org/t/ai-aider-emacs-aider-el/28064/15">抛�
 </p>
 
 
-<figure id="orgb0f06c0">
+<figure id="orgbaab1de">
 <img src="https://testingcf.jsdelivr.net/gh/vandeefeng/gitbox@main/img/gptel-summary.gif" class="img" width="50%" height="50%">
 
 </figure>
@@ -1859,9 +1859,9 @@ INFO is the data passed by org-protocol."</span>
 </div>
 </div>
 </div>
-<div id="outline-container-orgd3f369d" class="outline-2">
-<h2 id="orgd3f369d">ChangeLog</h2>
-<div class="outline-text-2" id="text-orgd3f369d">
+<div id="outline-container-orga63e5db" class="outline-2">
+<h2 id="orga63e5db">ChangeLog</h2>
+<div class="outline-text-2" id="text-orga63e5db">
 <ul class="org-ul">
 <li><p>
 2024-09-13: 校对文档。在使用了Nvim做MD笔记一个月之后，还是割舍不了org-mode的编辑体验，还有agenda。lisp的可玩性比lua还是高一些，比如<a href="https://github.com/jwiegley/dot-emacs/blob/master/lisp/org-roam-logseq.el">dot-emacs/lisp/org-roam-logseq.el at master · jwiegley/dot-emacs</a>这是一个把org-roam和Logseq联用的el。
@@ -1894,9 +1894,9 @@ INFO is the data passed by org-protocol."</span>
 </ul>
 </div>
 </div>
-<div id="outline-container-orga0618ed" class="outline-2">
-<h2 id="orga0618ed">Thanks</h2>
-<div class="outline-text-2" id="text-orga0618ed">
+<div id="outline-container-orgb4c3b69" class="outline-2">
+<h2 id="orgb4c3b69">Thanks</h2>
+<div class="outline-text-2" id="text-orgb4c3b69">
 <p>
 这个手册会持续更新，如果对你有所帮助，我会很开心。
 </p>
@@ -1923,6 +1923,7 @@ Imagining and creating！
             © 2022-<script>document.write(new Date().getFullYear())</script> Vandee. All rights reserved.
          </p>
         <div class="social-links"></div>
+       <a href="https://notbyai.fyi/"><img class="Not-By-AI" src="assets/Written-By-Human-Not-By-AI-Badge-white.svg" alt="Written by humans, not by AI"></a>
       </footer>
 
       <a href="#top" aria-label="go to top" title="Go to Top (Alt + G)"

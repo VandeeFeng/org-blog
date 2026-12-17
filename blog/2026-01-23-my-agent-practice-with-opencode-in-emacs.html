@@ -49,34 +49,34 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org197df00">TL;DR</a></li>
-<li><a href="#orgeb98ea8">Agent Skills</a>
+<li><a href="#org75da201">TL;DR</a></li>
+<li><a href="#orgfb0bdcf">Agent Skills</a>
 <ul>
-<li><a href="#org499b57f">简介</a></li>
-<li><a href="#org1f14231">SKILL 解决了什么问题</a></li>
-<li><a href="#org1ed5dc0">编写 SKILL 是在干什么</a></li>
+<li><a href="#orgdfaab12">简介</a></li>
+<li><a href="#org1ec7977">SKILL 解决了什么问题</a></li>
+<li><a href="#orga575fcc">编写 SKILL 是在干什么</a></li>
 </ul>
 </li>
-<li><a href="#orgb8fa868">My Agent Conf</a>
+<li><a href="#org512d5bd">My Agent Conf</a>
 <ul>
-<li><a href="#org1bdb276">Core Rules</a></li>
-<li><a href="#orgb91283e">Maintain a hierarchical codebase map</a></li>
-<li><a href="#org8baa0e3">Prepared with clear purpose</a></li>
-<li><a href="#org3f41858">Just files and loops, no more complicated</a></li>
-<li><a href="#org54c1a10">Handoff when stucked</a></li>
-<li><a href="#orga5cbd56">Maintain memory</a></li>
-<li><a href="#orgc6f6615">Maintain useful patterns</a></li>
-<li><a href="#orga2942c2">Maintain code quality and style</a></li>
+<li><a href="#org0914fcb">Core Rules</a></li>
+<li><a href="#org5ba4364">Maintain a hierarchical codebase map</a></li>
+<li><a href="#org0d2b52d">Prepared with clear purpose</a></li>
+<li><a href="#org9c77310">Just files and loops, no more complicated</a></li>
+<li><a href="#orgf8f84ff">Handoff when stucked</a></li>
+<li><a href="#orgf9b7150">Maintain memory</a></li>
+<li><a href="#orgbf2f385">Maintain useful patterns</a></li>
+<li><a href="#org20f5989">Maintain code quality and style</a></li>
 </ul>
 </li>
-<li><a href="#orgcc210ca">OpenCode in Emacs</a></li>
-<li><a href="#org45091d4">Bubblewrap Sandbox</a></li>
+<li><a href="#org3251cb4">OpenCode in Emacs</a></li>
+<li><a href="#org24b2912">Bubblewrap Sandbox</a></li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-org197df00" class="outline-2">
-<h2 id="org197df00">TL;DR</h2>
-<div class="outline-text-2" id="text-org197df00">
+<div id="outline-container-org75da201" class="outline-2">
+<h2 id="org75da201">TL;DR</h2>
+<div class="outline-text-2" id="text-org75da201">
 <p>
 虽然我不喜欢 vibe coding，但是 SKILL 是很值得学习的。
 </p>
@@ -90,13 +90,13 @@ Tool 是 LLM 的基础工具，agent 框架是操作系统，MCP 是 USB 接口�
 </p>
 </div>
 </div>
-<div id="outline-container-orgeb98ea8" class="outline-2">
-<h2 id="orgeb98ea8">Agent Skills</h2>
-<div class="outline-text-2" id="text-orgeb98ea8">
+<div id="outline-container-orgfb0bdcf" class="outline-2">
+<h2 id="orgfb0bdcf">Agent Skills</h2>
+<div class="outline-text-2" id="text-orgfb0bdcf">
 </div>
-<div id="outline-container-org499b57f" class="outline-3">
-<h3 id="org499b57f">简介</h3>
-<div class="outline-text-3" id="text-org499b57f">
+<div id="outline-container-orgdfaab12" class="outline-3">
+<h3 id="orgdfaab12">简介</h3>
+<div class="outline-text-3" id="text-orgdfaab12">
 <p>
 <a href="https://github.com/agentskills/agentskills">agentskills/agentskills</a> 是前段时间 <a href="https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation">Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF)</a> Claude 开源的。
 </p>
@@ -136,9 +136,9 @@ SKILL 是一个本地文件夹，里面是 SKILL.md、scripts、references、tem
 </p>
 </div>
 </div>
-<div id="outline-container-org1f14231" class="outline-3">
-<h3 id="org1f14231">SKILL 解决了什么问题</h3>
-<div class="outline-text-3" id="text-org1f14231">
+<div id="outline-container-org1ec7977" class="outline-3">
+<h3 id="org1ec7977">SKILL 解决了什么问题</h3>
+<div class="outline-text-3" id="text-org1ec7977">
 <p>
 MCP 的工具信息会占用大量的 context 窗口，SKILL 很好的避免了这个问题。
 </p>
@@ -152,9 +152,9 @@ MCP 的工具信息会占用大量的 context 窗口，SKILL 很好的避免了�
 </p>
 </div>
 </div>
-<div id="outline-container-org1ed5dc0" class="outline-3">
-<h3 id="org1ed5dc0">编写 SKILL 是在干什么</h3>
-<div class="outline-text-3" id="text-org1ed5dc0">
+<div id="outline-container-orga575fcc" class="outline-3">
+<h3 id="orga575fcc">编写 SKILL 是在干什么</h3>
+<div class="outline-text-3" id="text-orga575fcc">
 <p>
 当遇到一种类型的问题时，把处理它们的方式规范性的固定下来，它就是一个 SKILL 了。
 </p>
@@ -177,9 +177,9 @@ MCP 的工具信息会占用大量的 context 窗口，SKILL 很好的避免了�
 </div>
 </div>
 </div>
-<div id="outline-container-orgb8fa868" class="outline-2">
-<h2 id="orgb8fa868">My Agent Conf</h2>
-<div class="outline-text-2" id="text-orgb8fa868">
+<div id="outline-container-org512d5bd" class="outline-2">
+<h2 id="org512d5bd">My Agent Conf</h2>
+<div class="outline-text-2" id="text-org512d5bd">
 <p>
 下面的每个标题就是我觉得在和 agent 合作的时候比较值得关注的地方，也是我现阶段理解到的一些实践原则。
 </p>
@@ -204,9 +204,9 @@ MCP 的工具信息会占用大量的 context 窗口，SKILL 很好的避免了�
 再一个，不了解 vibe 又怎么能说自己不喜欢呢？
 </p>
 </div>
-<div id="outline-container-org1bdb276" class="outline-3">
-<h3 id="org1bdb276">Core Rules</h3>
-<div class="outline-text-3" id="text-org1bdb276">
+<div id="outline-container-org0914fcb" class="outline-3">
+<h3 id="org0914fcb">Core Rules</h3>
+<div class="outline-text-3" id="text-org0914fcb">
 <p>
 Just files and loops!
 </p>
@@ -220,9 +220,9 @@ Keep it simple!
 </p>
 </div>
 </div>
-<div id="outline-container-orgb91283e" class="outline-3">
-<h3 id="orgb91283e">Maintain a hierarchical codebase map</h3>
-<div class="outline-text-3" id="text-orgb91283e">
+<div id="outline-container-org5ba4364" class="outline-3">
+<h3 id="org5ba4364">Maintain a hierarchical codebase map</h3>
+<div class="outline-text-3" id="text-org5ba4364">
 <blockquote>
 <p>
 Your best engineers don’t grep randomly. They have a mental map:
@@ -259,9 +259,9 @@ also: <a href="https://github.com/affaan-m/everything-claude-code/blob/main/comm
 </p>
 </div>
 </div>
-<div id="outline-container-org8baa0e3" class="outline-3">
-<h3 id="org8baa0e3">Prepared with clear purpose</h3>
-<div class="outline-text-3" id="text-org8baa0e3">
+<div id="outline-container-org0d2b52d" class="outline-3">
+<h3 id="org0d2b52d">Prepared with clear purpose</h3>
+<div class="outline-text-3" id="text-org0d2b52d">
 <p>
 SKILL: Onboard <a href="https://github.com/ChrisWiles/claude-code-showcase/blob/main/.claude/commands/onboard.md">https://github.com/ChrisWiles/claude-code-showcase/blob/main/.claude/commands/onboard.md</a>
 </p>
@@ -279,9 +279,9 @@ SKILL: Onboard <a href="https://github.com/ChrisWiles/claude-code-showcase/blob/
 </p>
 </div>
 </div>
-<div id="outline-container-org3f41858" class="outline-3">
-<h3 id="org3f41858">Just files and loops, no more complicated</h3>
-<div class="outline-text-3" id="text-org3f41858">
+<div id="outline-container-org9c77310" class="outline-3">
+<h3 id="org9c77310">Just files and loops, no more complicated</h3>
+<div class="outline-text-3" id="text-org9c77310">
 <p>
 SKILL: Planning with Files <a href="https://github.com/OthmanAdi/planning-with-files">https://github.com/OthmanAdi/planning-with-files</a>
 </p>
@@ -357,9 +357,9 @@ session-info 是一个很简单的 tool，在 OpenCode 里用来获取当前 ses
 </div>
 </div>
 </div>
-<div id="outline-container-org54c1a10" class="outline-3">
-<h3 id="org54c1a10">Handoff when stucked</h3>
-<div class="outline-text-3" id="text-org54c1a10">
+<div id="outline-container-orgf8f84ff" class="outline-3">
+<h3 id="orgf8f84ff">Handoff when stucked</h3>
+<div class="outline-text-3" id="text-orgf8f84ff">
 <p>
 SKILL: handoff <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/commands/handoff.md">https://github.com/mitsuhiko/agent-stuff/blob/main/commands/handoff.md</a>
 </p>
@@ -369,9 +369,9 @@ SKILL: handoff <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/comma
 </p>
 </div>
 </div>
-<div id="outline-container-orga5cbd56" class="outline-3">
-<h3 id="orga5cbd56">Maintain memory</h3>
-<div class="outline-text-3" id="text-orga5cbd56">
+<div id="outline-container-orgf9b7150" class="outline-3">
+<h3 id="orgf9b7150">Maintain memory</h3>
+<div class="outline-text-3" id="text-orgf9b7150">
 <p>
 我把 planning-with-files 的文档和 Handoff 的文档当作项目的 memory，设计了一个简单的 SKILL 来根据关键字搜索：
 </p>
@@ -522,9 +522,9 @@ rg -i -C 2 -t md "$keywords" "$memory_dir" --follow
 </div>
 </div>
 </div>
-<div id="outline-container-orgc6f6615" class="outline-3">
-<h3 id="orgc6f6615">Maintain useful patterns</h3>
-<div class="outline-text-3" id="text-orgc6f6615">
+<div id="outline-container-orgbf2f385" class="outline-3">
+<h3 id="orgbf2f385">Maintain useful patterns</h3>
+<div class="outline-text-3" id="text-orgbf2f385">
 <p>
 SKILL: <a href="https://github.com/affaan-m/everything-claude-code/blob/main/commands/learn.md">https://github.com/affaan-m/everything-claude-code/blob/main/commands/learn.md</a>
 </p>
@@ -805,9 +805,9 @@ Last updated: [date]
 </div>
 </div>
 </div>
-<div id="outline-container-orga2942c2" class="outline-3">
-<h3 id="orga2942c2">Maintain code quality and style</h3>
-<div class="outline-text-3" id="text-orga2942c2">
+<div id="outline-container-org20f5989" class="outline-3">
+<h3 id="org20f5989">Maintain code quality and style</h3>
+<div class="outline-text-3" id="text-org20f5989">
 <p>
 SKILL: code-simplifier: <a href="https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md">https://github.com/anthropics/claude-plugins-official/blob/main/plugins/code-simplifier/agents/code-simplifier.md</a>
 </p>
@@ -826,9 +826,9 @@ LLM 在编写代码的时候，特别是大量代码，复杂代码的时候，�
 </div>
 </div>
 </div>
-<div id="outline-container-orgcc210ca" class="outline-2">
-<h2 id="orgcc210ca">OpenCode in Emacs</h2>
-<div class="outline-text-2" id="text-orgcc210ca">
+<div id="outline-container-org3251cb4" class="outline-2">
+<h2 id="org3251cb4">OpenCode in Emacs</h2>
+<div class="outline-text-2" id="text-org3251cb4">
 <p>
 在 Emacs 里现在和 OpenCode 交互最方便的就是 <a href="https://github.com/xenodium/agent-shell">agent-shell</a> 了。
 </p>
@@ -1018,9 +1018,9 @@ Returns list of agent alists with :id, :name, :description."</span>
 </div>
 </div>
 </div>
-<div id="outline-container-org45091d4" class="outline-2">
-<h2 id="org45091d4">Bubblewrap Sandbox</h2>
-<div class="outline-text-2" id="text-org45091d4">
+<div id="outline-container-org24b2912" class="outline-2">
+<h2 id="org24b2912">Bubblewrap Sandbox</h2>
+<div class="outline-text-2" id="text-org24b2912">
 <p>
 Claude 官方在 Linux 里也是使用的 bubblewrap 作为 sandbox，并做了许多针对性的优化。
 </p>
@@ -1098,6 +1098,7 @@ Claude 官方在 Linux 里也是使用的 bubblewrap 作为 sandbox，并做了�
             © 2022-<script>document.write(new Date().getFullYear())</script> Vandee. All rights reserved.
          </p>
         <div class="social-links"></div>
+       <a href="https://notbyai.fyi/"><img class="Not-By-AI" src="assets/Written-By-Human-Not-By-AI-Badge-white.svg" alt="Written by humans, not by AI"></a>
       </footer>
 
       <a href="#top" aria-label="go to top" title="Go to Top (Alt + G)"

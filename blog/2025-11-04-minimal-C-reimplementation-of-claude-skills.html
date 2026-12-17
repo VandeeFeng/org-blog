@@ -49,27 +49,27 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgdcc2ecf">TL;DR</a></li>
-<li><a href="#org0c4ebbc">Claude Skills</a></li>
-<li><a href="#org5e9ee0b">复现 Claude Skills</a>
+<li><a href="#orgf9f5e97">TL;DR</a></li>
+<li><a href="#org8a1e1f8">Claude Skills</a></li>
+<li><a href="#org62df645">复现 Claude Skills</a>
 <ul>
-<li><a href="#orgc5e4f2b">核心实现</a></li>
+<li><a href="#org904a01a">核心实现</a></li>
 </ul>
 </li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-orgdcc2ecf" class="outline-2">
-<h2 id="orgdcc2ecf">TL;DR</h2>
-<div class="outline-text-2" id="text-orgdcc2ecf">
+<div id="outline-container-orgf9f5e97" class="outline-2">
+<h2 id="orgf9f5e97">TL;DR</h2>
+<div class="outline-text-2" id="text-orgf9f5e97">
 <p>
 大道至简，Claude Skills 的这个思路很符合我对 LLM 工具能力扩展的构想。
 </p>
 </div>
 </div>
-<div id="outline-container-org0c4ebbc" class="outline-2">
-<h2 id="org0c4ebbc">Claude Skills</h2>
-<div class="outline-text-2" id="text-org0c4ebbc">
+<div id="outline-container-org8a1e1f8" class="outline-2">
+<h2 id="org8a1e1f8">Claude Skills</h2>
+<div class="outline-text-2" id="text-org8a1e1f8">
 <p>
 Claude Skills 是 Claude 最近发布的新功能，它可以进一步扩展 Claude 模型的工具能力。
 </p>
@@ -132,9 +132,9 @@ Reference:
 </ul>
 </div>
 </div>
-<div id="outline-container-org5e9ee0b" class="outline-2">
-<h2 id="org5e9ee0b">复现 Claude Skills</h2>
-<div class="outline-text-2" id="text-org5e9ee0b">
+<div id="outline-container-org62df645" class="outline-2">
+<h2 id="org62df645">复现 Claude Skills</h2>
+<div class="outline-text-2" id="text-org62df645">
 <p>
 最近正好看到一个项目 <a href="https://github.com/bravenewxyz/agent-c">GitHub - bravenewxyz/agent-c: Ultra-lightweight AI Agent</a> ，从来没有想过一个 agent 可以有这么极简的实现方式。
 </p>
@@ -149,7 +149,7 @@ Reference:
 </p>
 
 
-<figure id="orgdf00048">
+<figure id="org14a9539">
 <img src="https://pic.vandee.art/images/agent-c-skills.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -158,9 +158,9 @@ Reference:
 源码在：<a href="https://github.com/VandeeFeng/agent-c">https://github.com/VandeeFeng/agent-c</a>
 </p>
 </div>
-<div id="outline-container-orgc5e4f2b" class="outline-3">
-<h3 id="orgc5e4f2b">核心实现</h3>
-<div class="outline-text-3" id="text-orgc5e4f2b">
+<div id="outline-container-org904a01a" class="outline-3">
+<h3 id="org904a01a">核心实现</h3>
+<div class="outline-text-3" id="text-org904a01a">
 <p>
 agent.c:6-41 - init_agent() 函数: 在系统初始化时将技能列表添加到 system prompt
 </p>
@@ -260,6 +260,7 @@ skill.c:156-219 - discover_skills() 函数: 发现所有可用技能并构建技
             © 2022-<script>document.write(new Date().getFullYear())</script> Vandee. All rights reserved.
          </p>
         <div class="social-links"></div>
+       <a href="https://notbyai.fyi/"><img class="Not-By-AI" src="assets/Written-By-Human-Not-By-AI-Badge-white.svg" alt="Written by humans, not by AI"></a>
       </footer>
 
       <a href="#top" aria-label="go to top" title="Go to Top (Alt + G)"

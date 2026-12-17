@@ -49,28 +49,28 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org25d45b1">TL;DR</a></li>
-<li><a href="#orgea9c0f4">折腾记录</a>
+<li><a href="#org0aa3161">TL;DR</a></li>
+<li><a href="#org221e323">折腾记录</a>
 <ul>
-<li><a href="#org4c415e1">Arch Linux 初始安装</a></li>
-<li><a href="#orge059476">i3-X11</a>
+<li><a href="#org45387af">Arch Linux 初始安装</a></li>
+<li><a href="#org6aa5f49">i3-X11</a>
 <ul>
-<li><a href="#org4e0e04b">安装：</a></li>
-<li><a href="#org6287198">配置</a></li>
-<li><a href="#org56535ce">其他设定</a></li>
+<li><a href="#org72addf0">安装：</a></li>
+<li><a href="#org018904c">配置</a></li>
+<li><a href="#org69e5c80">其他设定</a></li>
 </ul>
 </li>
-<li><a href="#orga6ee998">Sway-Wayland</a></li>
+<li><a href="#orgef1e01c">Sway-Wayland</a></li>
 </ul>
 </li>
-<li><a href="#org65666ca">冤家 Fcitx 和 Emacs</a></li>
-<li><a href="#org0d33de9">小结</a></li>
+<li><a href="#orgf820760">冤家 Fcitx 和 Emacs</a></li>
+<li><a href="#org86620a4">小结</a></li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-org25d45b1" class="outline-2">
-<h2 id="org25d45b1">TL;DR</h2>
-<div class="outline-text-2" id="text-org25d45b1">
+<div id="outline-container-org0aa3161" class="outline-2">
+<h2 id="org0aa3161">TL;DR</h2>
+<div class="outline-text-2" id="text-org0aa3161">
 <p>
 Both stable and unstable until you linux.
 </p>
@@ -84,9 +84,9 @@ Linux 好玩是好玩，就是不太稳定，会遇到很多小问题。Linux �
 </p>
 </div>
 </div>
-<div id="outline-container-orgea9c0f4" class="outline-2">
-<h2 id="orgea9c0f4">折腾记录</h2>
-<div class="outline-text-2" id="text-orgea9c0f4">
+<div id="outline-container-org221e323" class="outline-2">
+<h2 id="org221e323">折腾记录</h2>
+<div class="outline-text-2" id="text-org221e323">
 <p>
 近道都是远路，尝试过几个大佬自己封装好的 Arch Linux，附带了桌面环境的安装和配置。是挺方便的，但是遇到一些小问题的时候，由于不知道他具体是怎么实现的一些功能，又要去看文档和源码。我这个电脑又比较老了，很多问题都没有现成的答案和别人的复现。
 </p>
@@ -100,14 +100,14 @@ Linux 好玩是好玩，就是不太稳定，会遇到很多小问题。Linux �
 </p>
 
 
-<figure id="org43e25f3">
+<figure id="org85406b0">
 <img src="https://pic.vandee.art/images/2025-08-12_16-18.png" class="img" width="70%" height="70%">
 
 </figure>
 </div>
-<div id="outline-container-org4c415e1" class="outline-3">
-<h3 id="org4c415e1">Arch Linux 初始安装</h3>
-<div class="outline-text-3" id="text-org4c415e1">
+<div id="outline-container-org45387af" class="outline-3">
+<h3 id="org45387af">Arch Linux 初始安装</h3>
+<div class="outline-text-3" id="text-org45387af">
 <p>
 <a href="https://archlinux.org/download/">Arch Linux - Downloads</a> 页面下载最新的 ISO 文件，有很多国内镜像可以选。写入 U 盘之后，进入 BIOS 启动 U 盘引导。
 </p>
@@ -132,16 +132,16 @@ Arch Linux 的镜像对国内环境太友好了，差不多 10 分钟就安装�
 </p>
 </div>
 </div>
-<div id="outline-container-orge059476" class="outline-3">
-<h3 id="orge059476">i3-X11</h3>
-<div class="outline-text-3" id="text-orge059476">
+<div id="outline-container-org6aa5f49" class="outline-3">
+<h3 id="org6aa5f49">i3-X11</h3>
+<div class="outline-text-3" id="text-org6aa5f49">
 <p>
 <a href="https://github.com/i3/i3">i3</a> 的简洁实在太爱了。
 </p>
 </div>
-<div id="outline-container-org4e0e04b" class="outline-4">
-<h4 id="org4e0e04b">安装：</h4>
-<div class="outline-text-4" id="text-org4e0e04b">
+<div id="outline-container-org72addf0" class="outline-4">
+<h4 id="org72addf0">安装：</h4>
+<div class="outline-text-4" id="text-org72addf0">
 <div class="org-src-container">
 <pre class="src src-bash"><code>sudo pacman -S i3 xorg xorg-xinit
 
@@ -154,9 +154,9 @@ Arch Linux 的镜像对国内环境太友好了，差不多 10 分钟就安装�
 </p>
 </div>
 </div>
-<div id="outline-container-org6287198" class="outline-4">
-<h4 id="org6287198">配置</h4>
-<div class="outline-text-4" id="text-org6287198">
+<div id="outline-container-org018904c" class="outline-4">
+<h4 id="org018904c">配置</h4>
+<div class="outline-text-4" id="text-org018904c">
 <ul class="org-ul">
 <li><p>
 设置鼠标滚轮翻转
@@ -208,13 +208,13 @@ smart_borders on
 </ul>
 </div>
 </div>
-<div id="outline-container-org56535ce" class="outline-4">
-<h4 id="org56535ce">其他设定</h4>
+<div id="outline-container-org69e5c80" class="outline-4">
+<h4 id="org69e5c80">其他设定</h4>
 </div>
 </div>
-<div id="outline-container-orga6ee998" class="outline-3">
-<h3 id="orga6ee998">Sway-Wayland</h3>
-<div class="outline-text-3" id="text-orga6ee998">
+<div id="outline-container-orgef1e01c" class="outline-3">
+<h3 id="orgef1e01c">Sway-Wayland</h3>
+<div class="outline-text-3" id="text-orgef1e01c">
 <p>
 2025-09-01 added
 </p>
@@ -255,9 +255,9 @@ dmenu 换成了 fuzzel，也很轻量。
 </div>
 </div>
 </div>
-<div id="outline-container-org65666ca" class="outline-2">
-<h2 id="org65666ca">冤家 Fcitx 和 Emacs</h2>
-<div class="outline-text-2" id="text-org65666ca">
+<div id="outline-container-orgf820760" class="outline-2">
+<h2 id="orgf820760">冤家 Fcitx 和 Emacs</h2>
+<div class="outline-text-2" id="text-orgf820760">
 <p>
 <code>~/.xprofile</code>
 </p>
@@ -309,9 +309,9 @@ dmenu 换成了 fuzzel，也很轻量。
 </p>
 </div>
 </div>
-<div id="outline-container-org0d33de9" class="outline-2">
-<h2 id="org0d33de9">小结</h2>
-<div class="outline-text-2" id="text-org0d33de9">
+<div id="outline-container-org86620a4" class="outline-2">
+<h2 id="org86620a4">小结</h2>
+<div class="outline-text-2" id="text-org86620a4">
 <p>
 这可能就是 Linux 一直不是流行的桌面环境的原因，它的桌面环境和 win、mac 比起来不那么稳定，不同的硬件配置和环境遇到的问题都不一样，得自己看文档解决。但这同时也是 hacker、nerd 和折腾仔（我）喜欢 Linux 的原因，它和 Emacs 一样，都是我的赛伯乐高。
 </p>
@@ -328,6 +328,7 @@ Linux 就是我会一直使用下去的操作系统, <a href="https://www.vandee
             © 2022-<script>document.write(new Date().getFullYear())</script> Vandee. All rights reserved.
          </p>
         <div class="social-links"></div>
+       <a href="https://notbyai.fyi/"><img class="Not-By-AI" src="assets/Written-By-Human-Not-By-AI-Badge-white.svg" alt="Written by humans, not by AI"></a>
       </footer>
 
       <a href="#top" aria-label="go to top" title="Go to Top (Alt + G)"

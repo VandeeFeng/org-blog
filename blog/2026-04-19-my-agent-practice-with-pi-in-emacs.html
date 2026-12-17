@@ -49,19 +49,19 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgbeaf9cf">TL;DR</a></li>
-<li><a href="#org7be48fa">Pimacs</a></li>
-<li><a href="#orgc13e8d9">My Pi Extensions</a>
+<li><a href="#orgbcf2fbe">TL;DR</a></li>
+<li><a href="#org6527bb1">Pimacs</a></li>
+<li><a href="#orge181c73">My Pi Extensions</a>
 <ul>
-<li><a href="#org2d4a9fc">Command Rule</a></li>
-<li><a href="#org3e7bc18">Subagent</a></li>
-<li><a href="#orge6bbd4e">Rtk Command Proxy</a></li>
-<li><a href="#org9c39ae6">File Explore</a></li>
-<li><a href="#org96e315a">@file Improve</a></li>
-<li><a href="#orgc29c9a8">Others</a></li>
+<li><a href="#org5d9edf0">Command Rule</a></li>
+<li><a href="#org0d7bfd3">Subagent</a></li>
+<li><a href="#orgd531a2b">Rtk Command Proxy</a></li>
+<li><a href="#org86c38a7">File Explore</a></li>
+<li><a href="#orgd047874">@file Improve</a></li>
+<li><a href="#orge4fc212">Others</a></li>
 </ul>
 </li>
-<li><a href="#org7855286">Custom Emacs Functions</a></li>
+<li><a href="#orge477f90">Custom Emacs Functions</a></li>
 </ul>
 </div>
 </nav>
@@ -96,9 +96,9 @@ Pi 现在加入 earendil 公司了，增加了一个很小的遥测，可以主�
 <p>
 我看了一下最近的几个版本 release，有一部分是为了 OpenClaw。
 </p>
-<div id="outline-container-orgbeaf9cf" class="outline-2">
-<h2 id="orgbeaf9cf">TL;DR</h2>
-<div class="outline-text-2" id="text-orgbeaf9cf">
+<div id="outline-container-orgbcf2fbe" class="outline-2">
+<h2 id="orgbcf2fbe">TL;DR</h2>
+<div class="outline-text-2" id="text-orgbcf2fbe">
 <p>
 记录一下现在在 Emacs 里使用 pi 的配置。
 </p>
@@ -108,9 +108,9 @@ Pi 现在加入 earendil 公司了，增加了一个很小的遥测，可以主�
 </p>
 </div>
 </div>
-<div id="outline-container-org7be48fa" class="outline-2">
-<h2 id="org7be48fa">Pimacs</h2>
-<div class="outline-text-2" id="text-org7be48fa">
+<div id="outline-container-org6527bb1" class="outline-2">
+<h2 id="org6527bb1">Pimacs</h2>
+<div class="outline-text-2" id="text-org6527bb1">
 <p>
 <a href="https://github.com/VandeeFeng/pimacs">VandeeFeng/pimacs: Emacs frontend for the pi coding agent</a> forked from <a href="https://github.com/dnouri/pi-coding-agent">https://github.com/dnouri/pi-coding-agent</a> ，后面就叫他 pimacs。
 </p>
@@ -194,9 +194,9 @@ insert region:
 </ul>
 </div>
 </div>
-<div id="outline-container-orgc13e8d9" class="outline-2">
-<h2 id="orgc13e8d9">My Pi Extensions</h2>
-<div class="outline-text-2" id="text-orgc13e8d9">
+<div id="outline-container-orge181c73" class="outline-2">
+<h2 id="orge181c73">My Pi Extensions</h2>
+<div class="outline-text-2" id="text-orge181c73">
 <p>
 <a href="https://www.vandee.art/blog/2026-02-17-my-minimalist-approach-to-agent-memory-management.html">我的 Agent Memory 极简管理方案</a> 之前在这里已经列出了几个，统一再这里补充一下。
 </p>
@@ -205,9 +205,9 @@ insert region:
 后面有更新就只在这里更新了，自己看起来也方便一点。
 </p>
 </div>
-<div id="outline-container-org2d4a9fc" class="outline-3">
-<h3 id="org2d4a9fc">Command Rule</h3>
-<div class="outline-text-3" id="text-org2d4a9fc">
+<div id="outline-container-org5d9edf0" class="outline-3">
+<h3 id="org5d9edf0">Command Rule</h3>
+<div class="outline-text-3" id="text-org5d9edf0">
 <p>
 pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 生成了一个 extension 来禁止一些 shell 指令的调用，例如 rm，git push，git commit。
 </p>
@@ -564,9 +564,9 @@ pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 
 </div>
 </div>
 </div>
-<div id="outline-container-org3e7bc18" class="outline-3">
-<h3 id="org3e7bc18">Subagent</h3>
-<div class="outline-text-3" id="text-org3e7bc18">
+<div id="outline-container-org0d7bfd3" class="outline-3">
+<h3 id="org0d7bfd3">Subagent</h3>
+<div class="outline-text-3" id="text-org0d7bfd3">
 <p>
 pi 的原始设计理念里，没有 subagent，所以也就没有 @agent 这种快速调用 subagent 在独立上下文里运行再返回结果给主 agent 的设计。
 </p>
@@ -1646,9 +1646,9 @@ agent-buff.ts:
 </div>
 </div>
 </div>
-<div id="outline-container-orge6bbd4e" class="outline-3">
-<h3 id="orge6bbd4e">Rtk Command Proxy</h3>
-<div class="outline-text-3" id="text-orge6bbd4e">
+<div id="outline-container-orgd531a2b" class="outline-3">
+<h3 id="orgd531a2b">Rtk Command Proxy</h3>
+<div class="outline-text-3" id="text-orgd531a2b">
 <p>
 <a href="https://github.com/rtk-ai/rtk">GitHub - rtk-ai/rtk</a> 这个项目可以简化常用 bash 指令的输出结果，长期使用可以节省许多 token。
 </p>
@@ -1927,9 +1927,9 @@ export -f resolve_uv_python python python3 pip pip3 poetry
 </div>
 </div>
 </div>
-<div id="outline-container-org9c39ae6" class="outline-3">
-<h3 id="org9c39ae6">File Explore</h3>
-<div class="outline-text-3" id="text-org9c39ae6">
+<div id="outline-container-org86c38a7" class="outline-3">
+<h3 id="org86c38a7">File Explore</h3>
+<div class="outline-text-3" id="text-org86c38a7">
 <p>
 原始版本是：<a href="https://github.com/mitsuhiko/agent-stuff/blob/main/extensions/files.ts">https://github.com/mitsuhiko/agent-stuff/blob/main/extensions/files.ts</a>
 </p>
@@ -3036,9 +3036,9 @@ export -f resolve_uv_python python python3 pip pip3 poetry
 </div>
 </div>
 </div>
-<div id="outline-container-org96e315a" class="outline-3">
-<h3 id="org96e315a">@file Improve</h3>
-<div class="outline-text-3" id="text-org96e315a">
+<div id="outline-container-orgd047874" class="outline-3">
+<h3 id="orgd047874">@file Improve</h3>
+<div class="outline-text-3" id="text-orgd047874">
 <p>
 有些模型在 Pi 里会识别不了 <code>@file</code> 的完整路径，这个插件就只是简单的 transform 了完整的路径到 input：
 </p>
@@ -3125,9 +3125,9 @@ pi 的 <a href="https://github.com/badlogic/pi-mono/releases/tag/v0.68.0">v0.68.
 </div>
 </div>
 </div>
-<div id="outline-container-orgc29c9a8" class="outline-3">
-<h3 id="orgc29c9a8">Others</h3>
-<div class="outline-text-3" id="text-orgc29c9a8">
+<div id="outline-container-orge4fc212" class="outline-3">
+<h3 id="orge4fc212">Others</h3>
+<div class="outline-text-3" id="text-orge4fc212">
 <p>
 <a href="https://github.com/mitsuhiko/agent-stuff/">https://github.com/mitsuhiko/agent-stuff/</a> 的作者写的这些 extension 都是很好的设计模板。
 </p>
@@ -3160,9 +3160,9 @@ prompt-editor.ts: <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/ex
 </div>
 </div>
 </div>
-<div id="outline-container-org7855286" class="outline-2">
-<h2 id="org7855286">Custom Emacs Functions</h2>
-<div class="outline-text-2" id="text-org7855286">
+<div id="outline-container-orge477f90" class="outline-2">
+<h2 id="orge477f90">Custom Emacs Functions</h2>
+<div class="outline-text-2" id="text-orge477f90">
 <p>
 有时候只是一些简单的小问题，不想打开终端或者 pimacs，就会用到这个在 Emacs 里快速用 <code>pi --no-session -p</code> 提问:
 </p>
@@ -3233,6 +3233,7 @@ prompt-editor.ts: <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/ex
             © 2022-<script>document.write(new Date().getFullYear())</script> Vandee. All rights reserved.
          </p>
         <div class="social-links"></div>
+       <a href="https://notbyai.fyi/"><img class="Not-By-AI" src="assets/Written-By-Human-Not-By-AI-Badge-white.svg" alt="Written by humans, not by AI"></a>
       </footer>
 
       <a href="#top" aria-label="go to top" title="Go to Top (Alt + G)"
