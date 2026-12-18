@@ -1,4 +1,6 @@
 (() => {
+  if (document.documentElement.dataset.tagGalaxy === "fallback") return;
+
   const circle = 2 * Math.PI;
   const scatterAngle = Math.PI / 8;
   const scatterExpansion = 0.18;

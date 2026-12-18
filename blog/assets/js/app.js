@@ -68,7 +68,9 @@
   }
 
   if (document.querySelector("#content > .tags-title")) {
-    loadScript(new URL("tag-galaxy.js", scriptBase).href).catch(reportLoadError);
+    loadScript(new URL("tag-galaxy.js", scriptBase).href)
+      .catch(reportLoadError)
+      .finally(() => delete document.documentElement.dataset.tagGalaxy);
   }
 
   const input = document.querySelector("#search-input");

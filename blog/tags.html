@@ -13,6 +13,18 @@
     <meta name="referrer" content="origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <script>
+      (() => {
+        const page = document.documentElement;
+        const loadTimeout = 3000;
+        page.dataset.tagGalaxy = "pending";
+        setTimeout(() => {
+          if (page.dataset.tagGalaxy === "pending") {
+            page.dataset.tagGalaxy = "fallback";
+          }
+        }, loadTimeout);
+      })();
+    </script>
     <link rel="stylesheet" href="assets/css/blog-style.css" type="text/css"/>
     <link rel="stylesheet"
           href="https://fonts.googleapis.cn/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&amp;display=swap"/>

@@ -747,6 +747,7 @@ li {
 }
 
 @media (width > 679px) {
+  [data-tag-galaxy="pending"] #content > :is(.tags-title, .post-date, .post-title):not(#search-results),
   #content > .tag-galaxy ~ :is(.tags-title, .post-date, .post-title):not(#search-results) {
     display: none;
   }
