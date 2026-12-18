@@ -79,7 +79,7 @@ Phi 最初的想法很简单：每个人都应该有一套属于自己的 Agent 
 </p>
 
 <p>
-编程能力有限，Phi 70% 的代码由 AI 生成，它是我学习和构建 agent 的一个实验，现在仍然有一些细小问题或 bug。经过大半年的日常使用和不断自迭代, it just works！(Linux only)
+编程能力有限，Phi 70% 的代码由 AI 生成，它是我学习和构建 agent 的一个实验，现在仍然有一些细小问题或 bug。经过大半年的日常使用和不断自迭代, it just works！
 </p>
 
 <p>
@@ -139,11 +139,11 @@ gateway                Agent runtime          terminal UI
 </div>
 
 <p>
-Phi 的 CLI 界面很多地方和 Pi 很像，但并不是用 rust 重写了 Pi 的 UI，Phi 基于 crossterm 构建了 phi-tui 库。在这之上，还原了很多我觉得 Pi 里设计的很好的 UI 交互方式。另一部分我不太喜欢的则参考了 Claude Code 的 CLI 界面。Phi 使用 terminal 原生 scrollback, 没有做 alternate screen，终端优化方面参考了许多 Pi 的源码。Phi CLI 界面的组件还可以声明内部能力，在 UI 注册组件的时候开关相应的能力以满足不同场景的需求，例如通过 gateway 开启 CLI 的时候需要关闭一些涉及安全问题的功能。
+Phi 的 CLI 界面很多地方和 Pi 很像，但并不是用 rust 重写了 Pi 的 UI，Phi 基于 crossterm 构建了 phi-tui 库。在这之上，还原了很多我觉得 Pi 里设计的很好的 UI 交互方式。另一部分我不太喜欢的则参考了 Claude Code 的 CLI 界面。Phi 提供 terminal 原生 scrollback 和 alternate screen 两种方式，终端优化方面参考了许多 Pi 的源码。Phi CLI 界面的组件还可以声明内部能力，在 UI 注册组件的时候开关相应的能力以满足不同场景的需求，例如通过 gateway 开启 CLI 的时候需要关闭一些涉及安全问题的功能。
 </p>
 
 
-<figure id="orge61abca">
+<figure id="orgbb17ebc">
 <img src="https://pic.vandee.art/images/phi-config.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -153,11 +153,15 @@ KISS (​Keep It Simple, Stupid) ，Everything is a file（一切皆文件）。
 </p>
 
 <p>
+Tool 方面，Bash，Read，Write，Edit 为默认工具，可以像 pi 一样主动开启可选的 Grep 和 Glob. Bash 提供前台和后台两种模式，后台方便跑一些长时间的指令。Agent 在执行 bash 的时候可以主动选择这两种模式，并且前台可以手动转换为后台。
+</p>
+
+<p>
 agent harness 部分参考了 Claude Code 的设计。subagent 通过 agent tool 来生成，harness manage 层负责 agent 之间的通信 agent message、agent 信息共享 mailbox、agent task 进度跟踪、agent 编排等，它不干预 agent 的内部执行。subagent 的另一个执行单元抽象是 task，由 master agent 通过 agent tool 指定。每一个 subagent 也都是一个 agent instance 实例，拥有各自的 session history 文件。Phi 也简陋的实现了 Claude Code 的 agent team 和 task list。这些都可以通过 Phi 的 <code>/tasks</code> slash command 弹出的 overlay panel 里观测和控制。
 </p>
 
 
-<figure id="org52490a0">
+<figure id="org027d51b">
 <img src="https://pic.vandee.art/images/phi-task-panel.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -167,13 +171,13 @@ Memory 在 pi-memory-md 的基础上重构。核心还是 md 文件和 memory an
 </p>
 
 
-<figure id="org3f2e9ea">
+<figure id="orgc99c02f">
 <img src="https://pic.vandee.art/images/phi-memory.png" class="img" width="60%" height="60%">
 
 </figure>
 
 <p>
-Phi-codemode 直接用 rust 重写了 pi codemode 源码的核心部分。codemode 很符合我在第一次了解 agent tool 内部原理之后的感觉。在最开始 agent 的 tool 功能很简陋，agent 的 workflow 也都是硬编排。当时就在想，要是 agent 能自己编写 tool workflow 就好了。现在模型能力足够了，codemode 的这种实现正是我当时的设想。
+Phi-codemode 用 rust 重写了 pi codemode 源码的核心部分。codemode 很符合我在第一次了解 agent tool 内部原理之后的感觉。在最开始 agent 的 tool 功能很简陋，agent 的 workflow 也都是硬编排。当时就在想，要是 agent 能自己编写 tool workflow 就好了。现在模型能力足够了，codemode 的这种实现正是我当时的设想。
 </p>
 
 <p>
@@ -189,7 +193,7 @@ Phi-remote 是 gateway 和 remote 插件。使用体验类似 OpenClaw/hermes ag
 </p>
 
 
-<figure id="org47751ff">
+<figure id="orgd4ec2b5">
 <img src="https://pic.vandee.art/images/phi-web.png" class="img" width="60%" height="60%">
 
 </figure>
