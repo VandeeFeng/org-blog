@@ -1,6 +1,27 @@
-(() => {
-  if (document.documentElement.dataset.tagGalaxy === "fallback") return;
+((renderGalaxy) => {
+  const tagsUrl = new URL("../../tags.html", document.currentScript.src);
+  if (location.pathname !== tagsUrl.pathname) return;
 
+  const page = document.documentElement;
+  const loadTimeout = 3000;
+  page.dataset.tagGalaxy = "pending";
+  const timeout = setTimeout(() => {
+    page.dataset.tagGalaxy = "fallback";
+  }, loadTimeout);
+
+  document.addEventListener(
+    "DOMContentLoaded",
+    () => {
+      clearTimeout(timeout);
+      try {
+        if (page.dataset.tagGalaxy === "pending") renderGalaxy();
+      } finally {
+        delete page.dataset.tagGalaxy;
+      }
+    },
+    { once: true },
+  );
+})(function renderGalaxy() {
   const circle = 2 * Math.PI;
   const scatterAngle = Math.PI / 8;
   const scatterExpansion = 0.18;
@@ -414,4 +435,4 @@
     const star = starAt(event);
     showPreview(star === selected ? undefined : star);
   });
-})();
+});
