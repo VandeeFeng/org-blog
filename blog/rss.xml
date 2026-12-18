@@ -5,7 +5,7 @@
 <description><![CDATA[Vandee's Blog]]></description>
 <link>https://www.vandee.art/blog/</link>
 <atom:link href="https://www.vandee.art/blog/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Fri, 18 Dec 2026 17:35:01 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 19:51:33 +0800</lastBuildDate>
 <item>
   <title><![CDATA[My agent suit from scratch - Phi φ]]></title>
   <description><![CDATA[
@@ -107,7 +107,7 @@ Phi 的 CLI 界面很多地方和 Pi 很像，但并不是用 rust 重写了 Pi 
 </p>
 
 
-<figure id="orgbb17ebc">
+<figure id="org68c2b10">
 <img src="https://pic.vandee.art/images/phi-config.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -125,7 +125,7 @@ agent harness 部分参考了 Claude Code 的设计。subagent 通过 agent tool
 </p>
 
 
-<figure id="org027d51b">
+<figure id="orgf56fc97">
 <img src="https://pic.vandee.art/images/phi-task-panel.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -135,7 +135,7 @@ Memory 在 pi-memory-md 的基础上重构。核心还是 md 文件和 memory an
 </p>
 
 
-<figure id="orgc99c02f">
+<figure id="orgb3fa364">
 <img src="https://pic.vandee.art/images/phi-memory.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -157,7 +157,7 @@ Phi-remote 是 gateway 和 remote 插件。使用体验类似 OpenClaw/hermes ag
 </p>
 
 
-<figure id="orgd4ec2b5">
+<figure id="org161befd">
 <img src="https://pic.vandee.art/images/phi-web.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -1148,7 +1148,7 @@ via: <a href="https://interconnected.org/home/2026/06/27/filtered">https://inter
 <h2 id="Phi">Phi</h2>
 <div class="outline-text-2" id="text-Phi">
 
-<figure id="org53b85c3">
+<figure id="orgcbefbda">
 <img src="https://pic.vandee.art/images/phi.png" class="img" width="50%" height="50%">
 
 </figure>
@@ -5546,19 +5546,19 @@ tmux 的运行状态会在 TUI 的 footer 部分持续显示。直接用 tmux �
 </p>
 
 
-<figure id="org7f92b54">
+<figure id="org151665b">
 <img src="https://pic.vandee.art/images/20260211_125004-agent1.png" class="img" width="60%" height="60%">
 
 </figure>
 
 
-<figure id="org12a701f">
+<figure id="orgff9a673">
 <img src="https://pic.vandee.art/images/20260211_125302-agent2.png" class="img" width="60%" height="60%">
 
 </figure>
 
 
-<figure id="org1be40e9">
+<figure id="orgd5ba46d">
 <img src="https://pic.vandee.art/images/20260211_125325-agent3.png" class="img" width="60%" height="60%">
 
 </figure>
