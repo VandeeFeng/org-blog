@@ -49,19 +49,19 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgaa24795">TL;DR</a></li>
-<li><a href="#org467eeb9">Phi 简介</a>
+<li><a href="#TL;DR">TL;DR</a></li>
+<li><a href="#Phi-简介">Phi 简介</a>
 <ul>
-<li><a href="#orgcce3d54">命名</a></li>
-<li><a href="#org8ff9ac7">设计和主要功能</a></li>
+<li><a href="#命名">命名</a></li>
+<li><a href="#设计和主要功能">设计和主要功能</a></li>
 </ul>
 </li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-orgaa24795" class="outline-2">
-<h2 id="orgaa24795">TL;DR</h2>
-<div class="outline-text-2" id="text-orgaa24795">
+<div id="outline-container-TL;DR" class="outline-2">
+<h2 id="TL;DR">TL;DR</h2>
+<div class="outline-text-2" id="text-TL;DR">
 <p>
 随着对 AI 的日常使用，我越来越需要一个更符合自己习惯和需求，可以自己掌控细节，不断迭代的 agent framework。另一方面，我觉得学习和了解一个新鲜事物很有效的方式就是直接上手。在从零构建 Phi 的过程中，边做边学，我掌握了许多关于 LLM、agent harness 设计的相关知识。
 </p>
@@ -71,9 +71,9 @@ intent/input -&gt; LLM -&gt; agent harness -&gt; agentic loop -&gt; output -&gt;
 </p>
 </div>
 </div>
-<div id="outline-container-org467eeb9" class="outline-2">
-<h2 id="org467eeb9">Phi 简介</h2>
-<div class="outline-text-2" id="text-org467eeb9">
+<div id="outline-container-Phi-简介" class="outline-2">
+<h2 id="Phi-简介">Phi 简介</h2>
+<div class="outline-text-2" id="text-Phi-简介">
 <p>
 Phi 最初的想法很简单：每个人都应该有一套属于自己的 Agent framework 和 starter kit。Phi 不打算像 Claude Code/Pi 那样全能，而是提供一个可以自由扩展的基础，专注于自己的个性化需求。和 Emacs 一样，Phi 是我的赛博乐高，也是一个可以自迭代的小伙伴。
 </p>
@@ -90,9 +90,9 @@ Github: <a href="https://github.com/VandeeFeng/phi">https://github.com/VandeeFen
 Phi 参考了很多 <a href="https://github.com/earendil-works/pi">Pi</a> 的设计和源码，非常感谢 Pi 的开源。
 </p>
 </div>
-<div id="outline-container-orgcce3d54" class="outline-3">
-<h3 id="orgcce3d54">命名</h3>
-<div class="outline-text-3" id="text-orgcce3d54">
+<div id="outline-container-命名" class="outline-3">
+<h3 id="命名">命名</h3>
+<div class="outline-text-3" id="text-命名">
 <p>
 <a href="https://en.wikipedia.org/wiki/Phi">Phi</a> （/faɪ/，/fiː/）取自希腊字母 φ。在数学中，它常用来表示黄金比例。斐波那契数列的黄金螺旋，这种迭代和周而复始，也对应着 agent loop 和无尽的未解之谜。φ 也很像 1 穿过 0，也就是二进制。
 </p>
@@ -122,9 +122,9 @@ Phi 参考了很多 <a href="https://github.com/earendil-works/pi">Pi</a> 的设
 </p>
 </div>
 </div>
-<div id="outline-container-org8ff9ac7" class="outline-3">
-<h3 id="org8ff9ac7">设计和主要功能</h3>
-<div class="outline-text-3" id="text-org8ff9ac7">
+<div id="outline-container-设计和主要功能" class="outline-3">
+<h3 id="设计和主要功能">设计和主要功能</h3>
+<div class="outline-text-3" id="text-设计和主要功能">
 <p>
 Phi 主要包括 SDK（基于 Rig），CLI/TUI 界面，Gateway。
 </p>
@@ -143,7 +143,7 @@ Phi 的 CLI 界面很多地方和 Pi 很像，但并不是用 rust 重写了 Pi 
 </p>
 
 
-<figure id="org998e01c">
+<figure id="org5af9d41">
 <img src="https://pic.vandee.art/images/phi-config.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -157,7 +157,7 @@ agent harness 部分参考了 Claude Code 的设计。subagent 通过 agent tool
 </p>
 
 
-<figure id="org04c4cfe">
+<figure id="orge1a389f">
 <img src="https://pic.vandee.art/images/phi-task-panel.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -167,7 +167,7 @@ Memory 在 pi-memory-md 的基础上重构。核心还是 md 文件和 memory an
 </p>
 
 
-<figure id="org2a29e9a">
+<figure id="orgc8f46f6">
 <img src="https://pic.vandee.art/images/phi-memory.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -189,7 +189,7 @@ Phi-remote 是 gateway 和 remote 插件。使用体验类似 OpenClaw/hermes ag
 </p>
 
 
-<figure id="orgf07b98d">
+<figure id="orgabb049f">
 <img src="https://pic.vandee.art/images/phi-web.png" class="img" width="60%" height="60%">
 
 </figure>

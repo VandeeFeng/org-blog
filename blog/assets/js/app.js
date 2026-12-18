@@ -158,7 +158,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const anchor = document.createElement("a");
     anchor.className = "heading-anchor";
-    anchor.href = `#${headerId}`;
+    anchor.href = `#${encodeURIComponent(headerId)}`;
     anchor.textContent = "#";
     anchor.setAttribute("aria-label", `Link to ${header.textContent}`);
 
@@ -168,10 +168,5 @@ document.addEventListener("DOMContentLoaded", function () {
 
     header.style.margin = "0";
     header.style.padding = "0";
-
-    anchor.addEventListener("click", (event) => {
-      event.preventDefault();
-      window.location.hash = headerId;
-    });
   });
 });

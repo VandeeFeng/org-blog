@@ -49,12 +49,12 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org443bd37">Pi-mono</a></li>
-<li><a href="#org219cc3a">Pi-mono Extension</a>
+<li><a href="#Pi-mono">Pi-mono</a></li>
+<li><a href="#Pi-mono-Extension">Pi-mono Extension</a>
 <ul>
-<li><a href="#org93cf647">Command Rule</a></li>
-<li><a href="#org2fbae81">Subagent</a></li>
-<li><a href="#orgbd7b8b2">Rtk command proxy</a></li>
+<li><a href="#Command-Rule">Command Rule</a></li>
+<li><a href="#Subagent">Subagent</a></li>
+<li><a href="#Rtk-command-proxy">Rtk command proxy</a></li>
 </ul>
 </li>
 </ul>
@@ -71,9 +71,9 @@
 <p>
 大道至简，这大概是 Scaling Law 之后，agent 领域现在的新铁律了。
 </p>
-<div id="outline-container-org443bd37" class="outline-2">
-<h2 id="org443bd37">Pi-mono</h2>
-<div class="outline-text-2" id="text-org443bd37">
+<div id="outline-container-Pi-mono" class="outline-2">
+<h2 id="Pi-mono">Pi-mono</h2>
+<div class="outline-text-2" id="text-Pi-mono">
 <p>
 pi-mono 的 agent 设计的极为简洁：只有 read，bash，edit，write 四个基础工具，system prompt 也设计的非常简洁。AI agent ≈ Tools + loops.
 </p>
@@ -153,16 +153,16 @@ Coding agents have this nice property that they're basically a chat interface. T
 </p>
 </div>
 </div>
-<div id="outline-container-org219cc3a" class="outline-2">
-<h2 id="org219cc3a">Pi-mono Extension</h2>
-<div class="outline-text-2" id="text-org219cc3a">
+<div id="outline-container-Pi-mono-Extension" class="outline-2">
+<h2 id="Pi-mono-Extension">Pi-mono Extension</h2>
+<div class="outline-text-2" id="text-Pi-mono-Extension">
 <p>
 前段时间刚开始深入一点折腾和看 OpenCode 的源码，想实现一些自定义的功能，但是这个项目已经做的太大了，pi-mono 更适合个人折腾。
 </p>
 </div>
-<div id="outline-container-org93cf647" class="outline-3">
-<h3 id="org93cf647">Command Rule</h3>
-<div class="outline-text-3" id="text-org93cf647">
+<div id="outline-container-Command-Rule" class="outline-3">
+<h3 id="Command-Rule">Command Rule</h3>
+<div class="outline-text-3" id="text-Command-Rule">
 <p>
 pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 生成了一个 extension 来禁止一些 shell 指令的调用，例如 rm，git push，git commit:
 </p>
@@ -464,9 +464,9 @@ pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 
 </div>
 </div>
 </div>
-<div id="outline-container-org2fbae81" class="outline-3">
-<h3 id="org2fbae81">Subagent</h3>
-<div class="outline-text-3" id="text-org2fbae81">
+<div id="outline-container-Subagent" class="outline-3">
+<h3 id="Subagent">Subagent</h3>
+<div class="outline-text-3" id="text-Subagent">
 <p>
 pi 的原始设计理念里，没有 subagent，所以也就没有 @agent 这种快速调用 subagent 在独立上下文里运行再返回结果给主 agent 的设计。
 </p>
@@ -488,19 +488,19 @@ tmux 的运行状态会在 TUI 的 footer 部分持续显示。直接用 tmux �
 </p>
 
 
-<figure id="orgeb0aed9">
+<figure id="org2141c9c">
 <img src="https://pic.vandee.art/images/20260211_125004-agent1.png" class="img" width="60%" height="60%">
 
 </figure>
 
 
-<figure id="org3cbcd63">
+<figure id="org5aeb785">
 <img src="https://pic.vandee.art/images/20260211_125302-agent2.png" class="img" width="60%" height="60%">
 
 </figure>
 
 
-<figure id="orgbd08687">
+<figure id="org8480f1b">
 <img src="https://pic.vandee.art/images/20260211_125325-agent3.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -1564,9 +1564,9 @@ agent-buff.ts:
 </div>
 </div>
 </div>
-<div id="outline-container-orgbd7b8b2" class="outline-3">
-<h3 id="orgbd7b8b2">Rtk command proxy</h3>
-<div class="outline-text-3" id="text-orgbd7b8b2">
+<div id="outline-container-Rtk-command-proxy" class="outline-3">
+<h3 id="Rtk-command-proxy">Rtk command proxy</h3>
+<div class="outline-text-3" id="text-Rtk-command-proxy">
 <p>
 <a href="https://github.com/rtk-ai/rtk">GitHub - rtk-ai/rtk</a> 这个项目可以简化常用 bash 指令的输出结果，长期使用可以节省许多 token。
 </p>

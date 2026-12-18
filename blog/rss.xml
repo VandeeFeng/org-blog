@@ -5,7 +5,7 @@
 <description><![CDATA[Vandee's Blog]]></description>
 <link>https://www.vandee.art/blog/</link>
 <atom:link href="https://www.vandee.art/blog/rss.xml" rel="self" type="application/rss+xml" />
-<lastBuildDate>Thu, 17 Dec 2026 16:21:21 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:34:16 +0800</lastBuildDate>
 <item>
   <title><![CDATA[My agent suit from scratch - Phi φ]]></title>
   <description><![CDATA[
@@ -13,19 +13,19 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgaa24795">TL;DR</a></li>
-<li><a href="#org467eeb9">Phi 简介</a>
+<li><a href="#TL;DR">TL;DR</a></li>
+<li><a href="#Phi-简介">Phi 简介</a>
 <ul>
-<li><a href="#orgcce3d54">命名</a></li>
-<li><a href="#org8ff9ac7">设计和主要功能</a></li>
+<li><a href="#命名">命名</a></li>
+<li><a href="#设计和主要功能">设计和主要功能</a></li>
 </ul>
 </li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-orgaa24795" class="outline-2">
-<h2 id="orgaa24795">TL;DR</h2>
-<div class="outline-text-2" id="text-orgaa24795">
+<div id="outline-container-TL;DR" class="outline-2">
+<h2 id="TL;DR">TL;DR</h2>
+<div class="outline-text-2" id="text-TL;DR">
 <p>
 随着对 AI 的日常使用，我越来越需要一个更符合自己习惯和需求，可以自己掌控细节，不断迭代的 agent framework。另一方面，我觉得学习和了解一个新鲜事物很有效的方式就是直接上手。在从零构建 Phi 的过程中，边做边学，我掌握了许多关于 LLM、agent harness 设计的相关知识。
 </p>
@@ -35,9 +35,9 @@ intent/input -&gt; LLM -&gt; agent harness -&gt; agentic loop -&gt; output -&gt;
 </p>
 </div>
 </div>
-<div id="outline-container-org467eeb9" class="outline-2">
-<h2 id="org467eeb9">Phi 简介</h2>
-<div class="outline-text-2" id="text-org467eeb9">
+<div id="outline-container-Phi-简介" class="outline-2">
+<h2 id="Phi-简介">Phi 简介</h2>
+<div class="outline-text-2" id="text-Phi-简介">
 <p>
 Phi 最初的想法很简单：每个人都应该有一套属于自己的 Agent framework 和 starter kit。Phi 不打算像 Claude Code/Pi 那样全能，而是提供一个可以自由扩展的基础，专注于自己的个性化需求。和 Emacs 一样，Phi 是我的赛博乐高，也是一个可以自迭代的小伙伴。
 </p>
@@ -54,9 +54,9 @@ Github: <a href="https://github.com/VandeeFeng/phi">https://github.com/VandeeFen
 Phi 参考了很多 <a href="https://github.com/earendil-works/pi">Pi</a> 的设计和源码，非常感谢 Pi 的开源。
 </p>
 </div>
-<div id="outline-container-orgcce3d54" class="outline-3">
-<h3 id="orgcce3d54">命名</h3>
-<div class="outline-text-3" id="text-orgcce3d54">
+<div id="outline-container-命名" class="outline-3">
+<h3 id="命名">命名</h3>
+<div class="outline-text-3" id="text-命名">
 <p>
 <a href="https://en.wikipedia.org/wiki/Phi">Phi</a> （/faɪ/，/fiː/）取自希腊字母 φ。在数学中，它常用来表示黄金比例。斐波那契数列的黄金螺旋，这种迭代和周而复始，也对应着 agent loop 和无尽的未解之谜。φ 也很像 1 穿过 0，也就是二进制。
 </p>
@@ -86,9 +86,9 @@ Phi 参考了很多 <a href="https://github.com/earendil-works/pi">Pi</a> 的设
 </p>
 </div>
 </div>
-<div id="outline-container-org8ff9ac7" class="outline-3">
-<h3 id="org8ff9ac7">设计和主要功能</h3>
-<div class="outline-text-3" id="text-org8ff9ac7">
+<div id="outline-container-设计和主要功能" class="outline-3">
+<h3 id="设计和主要功能">设计和主要功能</h3>
+<div class="outline-text-3" id="text-设计和主要功能">
 <p>
 Phi 主要包括 SDK（基于 Rig），CLI/TUI 界面，Gateway。
 </p>
@@ -107,7 +107,7 @@ Phi 的 CLI 界面很多地方和 Pi 很像，但并不是用 rust 重写了 Pi 
 </p>
 
 
-<figure id="org998e01c">
+<figure id="org5af9d41">
 <img src="https://pic.vandee.art/images/phi-config.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -121,7 +121,7 @@ agent harness 部分参考了 Claude Code 的设计。subagent 通过 agent tool
 </p>
 
 
-<figure id="org04c4cfe">
+<figure id="orge1a389f">
 <img src="https://pic.vandee.art/images/phi-task-panel.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -131,7 +131,7 @@ Memory 在 pi-memory-md 的基础上重构。核心还是 md 文件和 memory an
 </p>
 
 
-<figure id="org2a29e9a">
+<figure id="orgc8f46f6">
 <img src="https://pic.vandee.art/images/phi-memory.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -153,7 +153,7 @@ Phi-remote 是 gateway 和 remote 插件。使用体验类似 OpenClaw/hermes ag
 </p>
 
 
-<figure id="orgf07b98d">
+<figure id="orgabb049f">
 <img src="https://pic.vandee.art/images/phi-web.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -174,15 +174,15 @@ Phi-remote 是 gateway 和 remote 插件。使用体验类似 OpenClaw/hermes ag
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgea5c02c">TL;DR</a></li>
-<li><a href="#org787eff6">Parallel Thread</a></li>
-<li><a href="#orgc61d96a">当作是一种投资?</a></li>
+<li><a href="#TL;DR">TL;DR</a></li>
+<li><a href="#Parallel-Thread">Parallel Thread</a></li>
+<li><a href="#当作是一种投资?">当作是一种投资?</a></li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-orgea5c02c" class="outline-2">
-<h2 id="orgea5c02c">TL;DR</h2>
-<div class="outline-text-2" id="text-orgea5c02c">
+<div id="outline-container-TL;DR" class="outline-2">
+<h2 id="TL;DR">TL;DR</h2>
+<div class="outline-text-2" id="text-TL;DR">
 <p>
 2023 年 5 月 ChatGPT 的 App 正式上线，让人工智能、AI 的概念进入了大众视野。三年后，AI 已在信息流里包围了我们的生活。
 </p>
@@ -200,9 +200,9 @@ Meet Your Parallel Thread，时间就是金钱我的朋友！
 </p>
 </div>
 </div>
-<div id="outline-container-org787eff6" class="outline-2">
-<h2 id="org787eff6">Parallel Thread</h2>
-<div class="outline-text-2" id="text-org787eff6">
+<div id="outline-container-Parallel-Thread" class="outline-2">
+<h2 id="Parallel-Thread">Parallel Thread</h2>
+<div class="outline-text-2" id="text-Parallel-Thread">
 <p>
 现实是自我的一种映射，自我是和现实的交互反馈，而 AI 可以创建自我的虚拟映射。
 </p>
@@ -244,9 +244,9 @@ LLM 的输出是信息压缩后的概率生成。广义来说，我们对外界�
 </p>
 </div>
 </div>
-<div id="outline-container-orgc61d96a" class="outline-2">
-<h2 id="orgc61d96a">当作是一种投资?</h2>
-<div class="outline-text-2" id="text-orgc61d96a">
+<div id="outline-container-当作是一种投资?" class="outline-2">
+<h2 id="当作是一种投资?">当作是一种投资?</h2>
+<div class="outline-text-2" id="text-当作是一种投资?">
 <p>
 如果说工作所得（工资）是时间和自身价值的一种投资关系，那么普遍上它是牺牲了极高的自我价值，并且时间成本很高的一种投资，单位时间自身价值的转换率很低。
 </p>
@@ -285,23 +285,23 @@ LLM 的输出是信息压缩后的概率生成。广义来说，我们对外界�
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orga88990a">TL;DR</a></li>
-<li><a href="#org36f1ae7">Rules</a>
+<li><a href="#TL;DR">TL;DR</a></li>
+<li><a href="#Rules">Rules</a>
 <ul>
-<li><a href="#orge75a9b1">Maintain Mental &amp; Codebase map</a></li>
-<li><a href="#orgdf8e966">Maintain clear context</a></li>
-<li><a href="#org7ceed3d">Maintain useful patterns</a></li>
-<li><a href="#org35aee0c">Maintain code quality and style</a></li>
+<li><a href="#Maintain-Mental-&amp;-Codebase-map">Maintain Mental &amp; Codebase map</a></li>
+<li><a href="#Maintain-clear-context">Maintain clear context</a></li>
+<li><a href="#Maintain-useful-patterns">Maintain useful patterns</a></li>
+<li><a href="#Maintain-code-quality-and-style">Maintain code quality and style</a></li>
 </ul>
 </li>
-<li><a href="#org4699527">Experience</a></li>
-<li><a href="#org35ae8ef">My AGENTS.md</a></li>
+<li><a href="#Experience">Experience</a></li>
+<li><a href="#My-AGENTS.md">My AGENTS.md</a></li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-orga88990a" class="outline-2">
-<h2 id="orga88990a">TL;DR</h2>
-<div class="outline-text-2" id="text-orga88990a">
+<div id="outline-container-TL;DR" class="outline-2">
+<h2 id="TL;DR">TL;DR</h2>
+<div class="outline-text-2" id="text-TL;DR">
 <p>
 这段时间还是在构建 phi，它更像是一个可以自己迭代成长的小伙伴，不只是一个我在构建的工具。用别人的和自己做的，感觉还是很不一样。
 </p>
@@ -311,13 +311,13 @@ ClaudeCode，OpenCode，pi，现在是自己构建的 phi。汇总整理一下�
 </p>
 </div>
 </div>
-<div id="outline-container-org36f1ae7" class="outline-2">
-<h2 id="org36f1ae7">Rules</h2>
-<div class="outline-text-2" id="text-org36f1ae7">
+<div id="outline-container-Rules" class="outline-2">
+<h2 id="Rules">Rules</h2>
+<div class="outline-text-2" id="text-Rules">
 </div>
-<div id="outline-container-orge75a9b1" class="outline-3">
-<h3 id="orge75a9b1">Maintain Mental &amp; Codebase map</h3>
-<div class="outline-text-3" id="text-orge75a9b1">
+<div id="outline-container-Maintain-Mental-&amp;-Codebase-map" class="outline-3">
+<h3 id="Maintain-Mental-&amp;-Codebase-map">Maintain Mental &amp; Codebase map</h3>
+<div class="outline-text-3" id="text-Maintain-Mental-&amp;-Codebase-map">
 <blockquote>
 <p>
 Your best engineers don’t grep randomly. They have a mental map:
@@ -354,9 +354,9 @@ design*.md 涵盖：设计理念，业务职责边界，业务逻辑链条，关
 </p>
 </div>
 </div>
-<div id="outline-container-orgdf8e966" class="outline-3">
-<h3 id="orgdf8e966">Maintain clear context</h3>
-<div class="outline-text-3" id="text-orgdf8e966">
+<div id="outline-container-Maintain-clear-context" class="outline-3">
+<h3 id="Maintain-clear-context">Maintain clear context</h3>
+<div class="outline-text-3" id="text-Maintain-clear-context">
 <p>
 SKILL: Onboard <a href="https://github.com/ChrisWiles/claude-code-showcase/blob/main/.claude/commands/onboard.md">https://github.com/ChrisWiles/claude-code-showcase/blob/main/.claude/commands/onboard.md</a>
 </p>
@@ -384,9 +384,9 @@ SKILL: Onboard <a href="https://github.com/ChrisWiles/claude-code-showcase/blob/
 </ul>
 </div>
 </div>
-<div id="outline-container-org7ceed3d" class="outline-3">
-<h3 id="org7ceed3d">Maintain useful patterns</h3>
-<div class="outline-text-3" id="text-org7ceed3d">
+<div id="outline-container-Maintain-useful-patterns" class="outline-3">
+<h3 id="Maintain-useful-patterns">Maintain useful patterns</h3>
+<div class="outline-text-3" id="text-Maintain-useful-patterns">
 <p>
 SKILL: <a href="https://github.com/affaan-m/everything-claude-code/blob/main/commands/learn.md">https://github.com/affaan-m/everything-claude-code/blob/main/commands/learn.md</a>
 </p>
@@ -651,9 +651,9 @@ Last updated: [date]
 </div>
 </div>
 </div>
-<div id="outline-container-org35aee0c" class="outline-3">
-<h3 id="org35aee0c">Maintain code quality and style</h3>
-<div class="outline-text-3" id="text-org35aee0c">
+<div id="outline-container-Maintain-code-quality-and-style" class="outline-3">
+<h3 id="Maintain-code-quality-and-style">Maintain code quality and style</h3>
+<div class="outline-text-3" id="text-Maintain-code-quality-and-style">
 <p>
 SKILL:
 </p>
@@ -682,9 +682,9 @@ code-review
 </div>
 </div>
 </div>
-<div id="outline-container-org4699527" class="outline-2">
-<h2 id="org4699527">Experience</h2>
-<div class="outline-text-2" id="text-org4699527">
+<div id="outline-container-Experience" class="outline-2">
+<h2 id="Experience">Experience</h2>
+<div class="outline-text-2" id="text-Experience">
 <p>
 LLM 生成的代码很容易出现这些问题：
 </p>
@@ -720,9 +720,9 @@ LLM 生成的代码很容易出现这些问题：
 </p>
 </div>
 </div>
-<div id="outline-container-org35ae8ef" class="outline-2">
-<h2 id="org35ae8ef">My AGENTS.md</h2>
-<div class="outline-text-2" id="text-org35ae8ef">
+<div id="outline-container-My-AGENTS.md" class="outline-2">
+<h2 id="My-AGENTS.md">My AGENTS.md</h2>
+<div class="outline-text-2" id="text-My-AGENTS.md">
 <p>
 AGENTS.md + SKILL:cooking
 </p>
@@ -914,9 +914,9 @@ Ref: <a href="https://fabiensanglard.net/agent.md/">My agent.md to improve LLM-a
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgbc8bab5">Intro</a></li>
-<li><a href="#org84ca703">What are you waiting for?</a></li>
-<li><a href="#org846646a">Others</a></li>
+<li><a href="#Intro">Intro</a></li>
+<li><a href="#What-are-you-waiting-for?">What are you waiting for?</a></li>
+<li><a href="#Others">Others</a></li>
 </ul>
 </div>
 </nav>
@@ -927,9 +927,9 @@ Ref: <a href="https://fabiensanglard.net/agent.md/">My agent.md to improve LLM-a
 <p>
 我们等待着额度的刷新和功能恢复。但是，What are you waiting for?
 </p>
-<div id="outline-container-orgbc8bab5" class="outline-2">
-<h2 id="orgbc8bab5">Intro</h2>
-<div class="outline-text-2" id="text-orgbc8bab5">
+<div id="outline-container-Intro" class="outline-2">
+<h2 id="Intro">Intro</h2>
+<div class="outline-text-2" id="text-Intro">
 <p>
 这几天的这种情况，应该能够叫作戒断反应了。我一直对 AI “软隔离”，所以这个戒断反应很小。
 </p>
@@ -947,9 +947,9 @@ Ref: <a href="https://fabiensanglard.net/agent.md/">My agent.md to improve LLM-a
 </p>
 </div>
 </div>
-<div id="outline-container-org84ca703" class="outline-2">
-<h2 id="org84ca703">What are you waiting for?</h2>
-<div class="outline-text-2" id="text-org84ca703">
+<div id="outline-container-What-are-you-waiting-for?" class="outline-2">
+<h2 id="What-are-you-waiting-for?">What are you waiting for?</h2>
+<div class="outline-text-2" id="text-What-are-you-waiting-for?">
 <p>
 巴菲特多次在不同的讲话里提到类似的观点：
 </p>
@@ -1009,9 +1009,9 @@ AI 提供了技能和知识的 buff，但它更提供了学习技能和知识的
 </p>
 </div>
 </div>
-<div id="outline-container-org846646a" class="outline-2">
-<h2 id="org846646a">Others</h2>
-<div class="outline-text-2" id="text-org846646a">
+<div id="outline-container-Others" class="outline-2">
+<h2 id="Others">Others</h2>
+<div class="outline-text-2" id="text-Others">
 <p>
 这几年，我慢慢形成了一个很有意思的循环：想法 -&gt; AI 讨论提出问题 -&gt; AI MVP 可能性实现 -&gt; 学习和复现 -&gt; 新的想法。
 </p>
@@ -1038,12 +1038,12 @@ AI 出现之后，纠结对错的口水战没太大意义，谁也不能让历�
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgc3debc3">Intent interface</a>
+<li><a href="#Intent-interface">Intent interface</a>
 <ul>
-<li><a href="#org06f5bc6">2026-06-28 add</a></li>
+<li><a href="#2026-06-28-add">2026-06-28 add</a></li>
 </ul>
 </li>
-<li><a href="#orgec68c76">Phi</a></li>
+<li><a href="#Phi">Phi</a></li>
 </ul>
 </div>
 </nav>
@@ -1066,9 +1066,9 @@ Claude Code 官方说过，它最开始就是一个简易的小玩意，在使�
 <p>
 对于我来说，phi 不仅仅是一个满足我个性化需求的 CLI/TUI Coding Agent，它更是我以后想扩展的 intent 接口。
 </p>
-<div id="outline-container-orgc3debc3" class="outline-2">
-<h2 id="orgc3debc3">Intent interface</h2>
-<div class="outline-text-2" id="text-orgc3debc3">
+<div id="outline-container-Intent-interface" class="outline-2">
+<h2 id="Intent-interface">Intent interface</h2>
+<div class="outline-text-2" id="text-Intent-interface">
 <p>
 如果说传统的用户交互界面分为 TUI 和 GUI，那么 AI 成为基础设施之后，我觉得 intent 就是最关键的。传统的用户界面就是用户意图和产品之间的桥梁，AI 可以把用户意图转换成更多的形式，可以传递更多的信息。
 </p>
@@ -1113,9 +1113,9 @@ AI 眼镜和 AI 可穿戴设备也就是在用户 intent 和 AI agent 之间的�
 更极端一点，我觉得甚至可以推出用户自定义 UI 的服务，agent 成为 intent 的驱动之后，做什么样的 UI 感觉也不太重要了，反正现在各大场的 Chat UI 看起来也差不多，还不如让用户自定义呢，我进入软件只是要语音输入或者打字而已，UI 张什么样不太关键吧。OpenClaw 一个吸引用户的地方，就是它可以自部署，通过不同的平台接入。把 agent 接口给用户，让用户自定义 “皮肤” ，根据积分解锁稀有的 agent 虚拟形象（集五福春节特供财神爷）,不是可以再赚一笔？
 </p>
 </div>
-<div id="outline-container-org06f5bc6" class="outline-3">
-<h3 id="org06f5bc6">2026-06-28 add</h3>
-<div class="outline-text-3" id="text-org06f5bc6">
+<div id="outline-container-2026-06-28-add" class="outline-3">
+<h3 id="2026-06-28-add">2026-06-28 add</h3>
+<div class="outline-text-3" id="text-2026-06-28-add">
 <blockquote>
 <p>
 So another motivation for form is to imply the first context of use, even if - and especially if - the product can be re-purposed or adapted for other contexts by the end user, once they have internalised the function of it.
@@ -1140,11 +1140,11 @@ via: <a href="https://interconnected.org/home/2026/06/27/filtered">https://inter
 </div>
 </div>
 </div>
-<div id="outline-container-orgec68c76" class="outline-2">
-<h2 id="orgec68c76">Phi</h2>
-<div class="outline-text-2" id="text-orgec68c76">
+<div id="outline-container-Phi" class="outline-2">
+<h2 id="Phi">Phi</h2>
+<div class="outline-text-2" id="text-Phi">
 
-<figure id="org71a2f1c">
+<figure id="org0b37df7">
 <img src="https://pic.vandee.art/images/phi.png" class="img" width="50%" height="50%">
 
 </figure>
@@ -1203,14 +1203,14 @@ pi + pi-memory-md 让 phi 的实现轻松了许多，再次感谢 pi 的开源�
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org1504272">Intro</a></li>
-<li><a href="#org2d26d4a">Emacs 配置</a></li>
+<li><a href="#Intro">Intro</a></li>
+<li><a href="#Emacs-配置">Emacs 配置</a></li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-org1504272" class="outline-2">
-<h2 id="org1504272">Intro</h2>
-<div class="outline-text-2" id="text-org1504272">
+<div id="outline-container-Intro" class="outline-2">
+<h2 id="Intro">Intro</h2>
+<div class="outline-text-2" id="text-Intro">
 <p>
 很久以前，我只知道浏览器是可以打开网页的一个东西。随着对代码的学习，现在才真正了解到它是什么。
 </p>
@@ -1240,9 +1240,9 @@ pi + pi-memory-md 让 phi 的实现轻松了许多，再次感谢 pi 的开源�
 </p>
 </div>
 </div>
-<div id="outline-container-org2d26d4a" class="outline-2">
-<h2 id="org2d26d4a">Emacs 配置</h2>
-<div class="outline-text-2" id="text-org2d26d4a">
+<div id="outline-container-Emacs-配置" class="outline-2">
+<h2 id="Emacs-配置">Emacs 配置</h2>
+<div class="outline-text-2" id="text-Emacs-配置">
 <p>
 <a href="https://joshblais.com/blog/emacs-as-my-browser/">Emacs is my browser - The Universe of Joshua Blais</a> 偶然看到这篇文章。
 </p>
@@ -1354,19 +1354,19 @@ pi + pi-memory-md 让 phi 的实现轻松了许多，再次感谢 pi 的开源�
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgbcf2fbe">TL;DR</a></li>
-<li><a href="#org6527bb1">Pimacs</a></li>
-<li><a href="#orge181c73">My Pi Extensions</a>
+<li><a href="#TL;DR">TL;DR</a></li>
+<li><a href="#Pimacs">Pimacs</a></li>
+<li><a href="#My-Pi-Extensions">My Pi Extensions</a>
 <ul>
-<li><a href="#org5d9edf0">Command Rule</a></li>
-<li><a href="#org0d7bfd3">Subagent</a></li>
-<li><a href="#orgd531a2b">Rtk Command Proxy</a></li>
-<li><a href="#org86c38a7">File Explore</a></li>
-<li><a href="#orgd047874">@file Improve</a></li>
-<li><a href="#orge4fc212">Others</a></li>
+<li><a href="#Command-Rule">Command Rule</a></li>
+<li><a href="#Subagent">Subagent</a></li>
+<li><a href="#Rtk-Command-Proxy">Rtk Command Proxy</a></li>
+<li><a href="#File-Explore">File Explore</a></li>
+<li><a href="#@file-Improve">@file Improve</a></li>
+<li><a href="#Others">Others</a></li>
 </ul>
 </li>
-<li><a href="#orge477f90">Custom Emacs Functions</a></li>
+<li><a href="#Custom-Emacs-Functions">Custom Emacs Functions</a></li>
 </ul>
 </div>
 </nav>
@@ -1401,9 +1401,9 @@ Pi 现在加入 earendil 公司了，增加了一个很小的遥测，可以主�
 <p>
 我看了一下最近的几个版本 release，有一部分是为了 OpenClaw。
 </p>
-<div id="outline-container-orgbcf2fbe" class="outline-2">
-<h2 id="orgbcf2fbe">TL;DR</h2>
-<div class="outline-text-2" id="text-orgbcf2fbe">
+<div id="outline-container-TL;DR" class="outline-2">
+<h2 id="TL;DR">TL;DR</h2>
+<div class="outline-text-2" id="text-TL;DR">
 <p>
 记录一下现在在 Emacs 里使用 pi 的配置。
 </p>
@@ -1413,9 +1413,9 @@ Pi 现在加入 earendil 公司了，增加了一个很小的遥测，可以主�
 </p>
 </div>
 </div>
-<div id="outline-container-org6527bb1" class="outline-2">
-<h2 id="org6527bb1">Pimacs</h2>
-<div class="outline-text-2" id="text-org6527bb1">
+<div id="outline-container-Pimacs" class="outline-2">
+<h2 id="Pimacs">Pimacs</h2>
+<div class="outline-text-2" id="text-Pimacs">
 <p>
 <a href="https://github.com/VandeeFeng/pimacs">VandeeFeng/pimacs: Emacs frontend for the pi coding agent</a> forked from <a href="https://github.com/dnouri/pi-coding-agent">https://github.com/dnouri/pi-coding-agent</a> ，后面就叫他 pimacs。
 </p>
@@ -1499,9 +1499,9 @@ insert region:
 </ul>
 </div>
 </div>
-<div id="outline-container-orge181c73" class="outline-2">
-<h2 id="orge181c73">My Pi Extensions</h2>
-<div class="outline-text-2" id="text-orge181c73">
+<div id="outline-container-My-Pi-Extensions" class="outline-2">
+<h2 id="My-Pi-Extensions">My Pi Extensions</h2>
+<div class="outline-text-2" id="text-My-Pi-Extensions">
 <p>
 <a href="https://www.vandee.art/blog/2026-02-17-my-minimalist-approach-to-agent-memory-management.html">我的 Agent Memory 极简管理方案</a> 之前在这里已经列出了几个，统一再这里补充一下。
 </p>
@@ -1510,9 +1510,9 @@ insert region:
 后面有更新就只在这里更新了，自己看起来也方便一点。
 </p>
 </div>
-<div id="outline-container-org5d9edf0" class="outline-3">
-<h3 id="org5d9edf0">Command Rule</h3>
-<div class="outline-text-3" id="text-org5d9edf0">
+<div id="outline-container-Command-Rule" class="outline-3">
+<h3 id="Command-Rule">Command Rule</h3>
+<div class="outline-text-3" id="text-Command-Rule">
 <p>
 pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 生成了一个 extension 来禁止一些 shell 指令的调用，例如 rm，git push，git commit。
 </p>
@@ -1869,9 +1869,9 @@ pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 
 </div>
 </div>
 </div>
-<div id="outline-container-org0d7bfd3" class="outline-3">
-<h3 id="org0d7bfd3">Subagent</h3>
-<div class="outline-text-3" id="text-org0d7bfd3">
+<div id="outline-container-Subagent" class="outline-3">
+<h3 id="Subagent">Subagent</h3>
+<div class="outline-text-3" id="text-Subagent">
 <p>
 pi 的原始设计理念里，没有 subagent，所以也就没有 @agent 这种快速调用 subagent 在独立上下文里运行再返回结果给主 agent 的设计。
 </p>
@@ -2951,9 +2951,9 @@ agent-buff.ts:
 </div>
 </div>
 </div>
-<div id="outline-container-orgd531a2b" class="outline-3">
-<h3 id="orgd531a2b">Rtk Command Proxy</h3>
-<div class="outline-text-3" id="text-orgd531a2b">
+<div id="outline-container-Rtk-Command-Proxy" class="outline-3">
+<h3 id="Rtk-Command-Proxy">Rtk Command Proxy</h3>
+<div class="outline-text-3" id="text-Rtk-Command-Proxy">
 <p>
 <a href="https://github.com/rtk-ai/rtk">GitHub - rtk-ai/rtk</a> 这个项目可以简化常用 bash 指令的输出结果，长期使用可以节省许多 token。
 </p>
@@ -3232,9 +3232,9 @@ export -f resolve_uv_python python python3 pip pip3 poetry
 </div>
 </div>
 </div>
-<div id="outline-container-org86c38a7" class="outline-3">
-<h3 id="org86c38a7">File Explore</h3>
-<div class="outline-text-3" id="text-org86c38a7">
+<div id="outline-container-File-Explore" class="outline-3">
+<h3 id="File-Explore">File Explore</h3>
+<div class="outline-text-3" id="text-File-Explore">
 <p>
 原始版本是：<a href="https://github.com/mitsuhiko/agent-stuff/blob/main/extensions/files.ts">https://github.com/mitsuhiko/agent-stuff/blob/main/extensions/files.ts</a>
 </p>
@@ -4341,9 +4341,9 @@ export -f resolve_uv_python python python3 pip pip3 poetry
 </div>
 </div>
 </div>
-<div id="outline-container-orgd047874" class="outline-3">
-<h3 id="orgd047874">@file Improve</h3>
-<div class="outline-text-3" id="text-orgd047874">
+<div id="outline-container-@file-Improve" class="outline-3">
+<h3 id="@file-Improve">@file Improve</h3>
+<div class="outline-text-3" id="text-@file-Improve">
 <p>
 有些模型在 Pi 里会识别不了 <code>@file</code> 的完整路径，这个插件就只是简单的 transform 了完整的路径到 input：
 </p>
@@ -4430,9 +4430,9 @@ pi 的 <a href="https://github.com/badlogic/pi-mono/releases/tag/v0.68.0">v0.68.
 </div>
 </div>
 </div>
-<div id="outline-container-orge4fc212" class="outline-3">
-<h3 id="orge4fc212">Others</h3>
-<div class="outline-text-3" id="text-orge4fc212">
+<div id="outline-container-Others" class="outline-3">
+<h3 id="Others">Others</h3>
+<div class="outline-text-3" id="text-Others">
 <p>
 <a href="https://github.com/mitsuhiko/agent-stuff/">https://github.com/mitsuhiko/agent-stuff/</a> 的作者写的这些 extension 都是很好的设计模板。
 </p>
@@ -4465,9 +4465,9 @@ prompt-editor.ts: <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/ex
 </div>
 </div>
 </div>
-<div id="outline-container-orge477f90" class="outline-2">
-<h2 id="orge477f90">Custom Emacs Functions</h2>
-<div class="outline-text-2" id="text-orge477f90">
+<div id="outline-container-Custom-Emacs-Functions" class="outline-2">
+<h2 id="Custom-Emacs-Functions">Custom Emacs Functions</h2>
+<div class="outline-text-2" id="text-Custom-Emacs-Functions">
 <p>
 有时候只是一些简单的小问题，不想打开终端或者 pimacs，就会用到这个在 Emacs 里快速用 <code>pi --no-session -p</code> 提问:
 </p>
@@ -4544,8 +4544,8 @@ prompt-editor.ts: <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/ex
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orge576354">源码之外</a></li>
-<li><a href="#orge570129">Agent Interaction Interface</a></li>
+<li><a href="#源码之外">源码之外</a></li>
+<li><a href="#Agent-Interaction-Interface">Agent Interaction Interface</a></li>
 </ul>
 </div>
 </nav>
@@ -4556,9 +4556,9 @@ prompt-editor.ts: <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/ex
 <p>
 但其实对 Claude Code 各方面的逆向其实就从来没有停止过。在愚人节前后放出来，让我觉得这可能不是巧合，Hacker 是最喜欢这种玩笑了。
 </p>
-<div id="outline-container-orge576354" class="outline-2">
-<h2 id="orge576354">源码之外</h2>
-<div class="outline-text-2" id="text-orge576354">
+<div id="outline-container-源码之外" class="outline-2">
+<h2 id="源码之外">源码之外</h2>
+<div class="outline-text-2" id="text-源码之外">
 <p>
 在 Claude Code 公开火了之后，各大 LLM 厂商也陆续推出了自己的 Coding CLI。
 </p>
@@ -4614,9 +4614,9 @@ via: <a href="https://interconnected.org/home/2026/04/18/headless">https://inter
 </blockquote>
 </div>
 </div>
-<div id="outline-container-orge570129" class="outline-2">
-<h2 id="orge570129">Agent Interaction Interface</h2>
-<div class="outline-text-2" id="text-orge570129">
+<div id="outline-container-Agent-Interaction-Interface" class="outline-2">
+<h2 id="Agent-Interaction-Interface">Agent Interaction Interface</h2>
+<div class="outline-text-2" id="text-Agent-Interaction-Interface">
 <p>
 模型能力卷到现在互相蒸馏，我感觉其实已经翻不出什么大的浪花了，各大厂有的没的隔一段时间就更新一个模型，在 benchmark 上刷刷数据。反倒是 interface 这块，由于 Claude Code 的这次泄露，今年下半年可能会百花齐放了。
 </p>
@@ -4769,10 +4769,10 @@ Karpathy 在去年的一个演讲里提到了软件 2.0 的概念，这个主要
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org38c6b0a">Pi-memory-md</a></li>
-<li><a href="#orgcebda99">我现在的 memory 架构</a>
+<li><a href="#Pi-memory-md">Pi-memory-md</a></li>
+<li><a href="#我现在的-memory-架构">我现在的 memory 架构</a>
 <ul>
-<li><a href="#orgfe0c2ae">handoff</a></li>
+<li><a href="#handoff">handoff</a></li>
 </ul>
 </li>
 </ul>
@@ -4801,9 +4801,9 @@ Karpathy 在去年的一个演讲里提到了软件 2.0 的概念，这个主要
 <p>
 我没有那么多 issue 和 task 需要用 beads 来管理，所以 beads 的核心功能其实我都用不上。
 </p>
-<div id="outline-container-org38c6b0a" class="outline-2">
-<h2 id="org38c6b0a">Pi-memory-md</h2>
-<div class="outline-text-2" id="text-org38c6b0a">
+<div id="outline-container-Pi-memory-md" class="outline-2">
+<h2 id="Pi-memory-md">Pi-memory-md</h2>
+<div class="outline-text-2" id="text-Pi-memory-md">
 <p>
 <a href="https://github.com/VandeeFeng/pi-memory-md">VandeeFeng/pi-memory-md</a>: 根据 letta 的核心实现，在 pi 里做了一个 pi 包来管理项目的 memory。
 </p>
@@ -4899,9 +4899,9 @@ memory 文件通过 GitHub 仓库来管理，在 session 开始的时候会自�
 </p>
 </div>
 </div>
-<div id="outline-container-orgcebda99" class="outline-2">
-<h2 id="orgcebda99">我现在的 memory 架构</h2>
-<div class="outline-text-2" id="text-orgcebda99">
+<div id="outline-container-我现在的-memory-架构" class="outline-2">
+<h2 id="我现在的-memory-架构">我现在的 memory 架构</h2>
+<div class="outline-text-2" id="text-我现在的-memory-架构">
 <p>
 除了 pi-memory-md，我还有两个管理 memory 的部分：handoff 和 planning-with-files。
 </p>
@@ -4910,9 +4910,9 @@ memory 文件通过 GitHub 仓库来管理，在 session 开始的时候会自�
 planning-with-files 把文件的保存目录设置为了 pi-memory-md 的项目目录下的 plan 文件夹，方便回顾一些复杂实现做了些什么，再用 learn skill 把有价值的部分生成可复用的 learnd skills。
 </p>
 </div>
-<div id="outline-container-orgfe0c2ae" class="outline-3">
-<h3 id="orgfe0c2ae">handoff</h3>
-<div class="outline-text-3" id="text-orgfe0c2ae">
+<div id="outline-container-handoff" class="outline-3">
+<h3 id="handoff">handoff</h3>
+<div class="outline-text-3" id="text-handoff">
 <p>
 handoff 是 copy 的 <a href="https://github.com/mitsuhiko/agent-stuff/blob/main/commands/handoff.md">https://github.com/mitsuhiko/agent-stuff/blob/main/commands/handoff.md</a> ，但是作者现在已经删除了这个文件。
 </p>
@@ -5103,12 +5103,12 @@ If a handoff file was provided, locate it in <span style="color: #b3b3b3;">`</sp
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org443bd37">Pi-mono</a></li>
-<li><a href="#org219cc3a">Pi-mono Extension</a>
+<li><a href="#Pi-mono">Pi-mono</a></li>
+<li><a href="#Pi-mono-Extension">Pi-mono Extension</a>
 <ul>
-<li><a href="#org93cf647">Command Rule</a></li>
-<li><a href="#org2fbae81">Subagent</a></li>
-<li><a href="#orgbd7b8b2">Rtk command proxy</a></li>
+<li><a href="#Command-Rule">Command Rule</a></li>
+<li><a href="#Subagent">Subagent</a></li>
+<li><a href="#Rtk-command-proxy">Rtk command proxy</a></li>
 </ul>
 </li>
 </ul>
@@ -5125,9 +5125,9 @@ If a handoff file was provided, locate it in <span style="color: #b3b3b3;">`</sp
 <p>
 大道至简，这大概是 Scaling Law 之后，agent 领域现在的新铁律了。
 </p>
-<div id="outline-container-org443bd37" class="outline-2">
-<h2 id="org443bd37">Pi-mono</h2>
-<div class="outline-text-2" id="text-org443bd37">
+<div id="outline-container-Pi-mono" class="outline-2">
+<h2 id="Pi-mono">Pi-mono</h2>
+<div class="outline-text-2" id="text-Pi-mono">
 <p>
 pi-mono 的 agent 设计的极为简洁：只有 read，bash，edit，write 四个基础工具，system prompt 也设计的非常简洁。AI agent ≈ Tools + loops.
 </p>
@@ -5207,16 +5207,16 @@ Coding agents have this nice property that they're basically a chat interface. T
 </p>
 </div>
 </div>
-<div id="outline-container-org219cc3a" class="outline-2">
-<h2 id="org219cc3a">Pi-mono Extension</h2>
-<div class="outline-text-2" id="text-org219cc3a">
+<div id="outline-container-Pi-mono-Extension" class="outline-2">
+<h2 id="Pi-mono-Extension">Pi-mono Extension</h2>
+<div class="outline-text-2" id="text-Pi-mono-Extension">
 <p>
 前段时间刚开始深入一点折腾和看 OpenCode 的源码，想实现一些自定义的功能，但是这个项目已经做的太大了，pi-mono 更适合个人折腾。
 </p>
 </div>
-<div id="outline-container-org93cf647" class="outline-3">
-<h3 id="org93cf647">Command Rule</h3>
-<div class="outline-text-3" id="text-org93cf647">
+<div id="outline-container-Command-Rule" class="outline-3">
+<h3 id="Command-Rule">Command Rule</h3>
+<div class="outline-text-3" id="text-Command-Rule">
 <p>
 pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 生成了一个 extension 来禁止一些 shell 指令的调用，例如 rm，git push，git commit:
 </p>
@@ -5518,9 +5518,9 @@ pi-mono 没有对 tool 调用的规则设定，参考 OpenCode 的实现 让 pi 
 </div>
 </div>
 </div>
-<div id="outline-container-org2fbae81" class="outline-3">
-<h3 id="org2fbae81">Subagent</h3>
-<div class="outline-text-3" id="text-org2fbae81">
+<div id="outline-container-Subagent" class="outline-3">
+<h3 id="Subagent">Subagent</h3>
+<div class="outline-text-3" id="text-Subagent">
 <p>
 pi 的原始设计理念里，没有 subagent，所以也就没有 @agent 这种快速调用 subagent 在独立上下文里运行再返回结果给主 agent 的设计。
 </p>
@@ -5542,19 +5542,19 @@ tmux 的运行状态会在 TUI 的 footer 部分持续显示。直接用 tmux �
 </p>
 
 
-<figure id="orgeb0aed9">
+<figure id="org2141c9c">
 <img src="https://pic.vandee.art/images/20260211_125004-agent1.png" class="img" width="60%" height="60%">
 
 </figure>
 
 
-<figure id="org3cbcd63">
+<figure id="org5aeb785">
 <img src="https://pic.vandee.art/images/20260211_125302-agent2.png" class="img" width="60%" height="60%">
 
 </figure>
 
 
-<figure id="orgbd08687">
+<figure id="org8480f1b">
 <img src="https://pic.vandee.art/images/20260211_125325-agent3.png" class="img" width="60%" height="60%">
 
 </figure>
@@ -6618,9 +6618,9 @@ agent-buff.ts:
 </div>
 </div>
 </div>
-<div id="outline-container-orgbd7b8b2" class="outline-3">
-<h3 id="orgbd7b8b2">Rtk command proxy</h3>
-<div class="outline-text-3" id="text-orgbd7b8b2">
+<div id="outline-container-Rtk-command-proxy" class="outline-3">
+<h3 id="Rtk-command-proxy">Rtk command proxy</h3>
+<div class="outline-text-3" id="text-Rtk-command-proxy">
 <p>
 <a href="https://github.com/rtk-ai/rtk">GitHub - rtk-ai/rtk</a> 这个项目可以简化常用 bash 指令的输出结果，长期使用可以节省许多 token。
 </p>

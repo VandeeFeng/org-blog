@@ -49,30 +49,30 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org92c27ca">TL;DR</a></li>
-<li><a href="#org7d9a65b">组合快捷键 VS 序列快捷键</a></li>
-<li><a href="#org03941a3">我的键位设置</a>
+<li><a href="#TL;DR">TL;DR</a></li>
+<li><a href="#组合快捷键-VS-序列快捷键">组合快捷键 VS 序列快捷键</a></li>
+<li><a href="#我的键位设置">我的键位设置</a>
 <ul>
-<li><a href="#org4ec23fe">General</a></li>
-<li><a href="#orgeda1009">mark &amp; move</a></li>
-<li><a href="#org0e130cd">hydra &amp; general</a></li>
-<li><a href="#org8b751e5">Misc</a></li>
+<li><a href="#General">General</a></li>
+<li><a href="#mark-&amp;-move">mark &amp; move</a></li>
+<li><a href="#hydra-&amp;-general">hydra &amp; general</a></li>
+<li><a href="#Misc">Misc</a></li>
 </ul>
 </li>
 </ul>
 </div>
 </nav>
-<div id="outline-container-org92c27ca" class="outline-2">
-<h2 id="org92c27ca">TL;DR</h2>
-<div class="outline-text-2" id="text-org92c27ca">
+<div id="outline-container-TL;DR" class="outline-2">
+<h2 id="TL;DR">TL;DR</h2>
+<div class="outline-text-2" id="text-TL;DR">
 <p>
 我更喜欢在 Emacs 里编辑文字和代码，但是更习惯 vim 的编辑模式和设计，Emacs 里原生的 Ctrl 组合键设计对于频繁的代码编辑来说，有点反人类。
 </p>
 </div>
 </div>
-<div id="outline-container-org7d9a65b" class="outline-2">
-<h2 id="org7d9a65b">组合快捷键 VS 序列快捷键</h2>
-<div class="outline-text-2" id="text-org7d9a65b">
+<div id="outline-container-组合快捷键-VS-序列快捷键" class="outline-2">
+<h2 id="组合快捷键-VS-序列快捷键">组合快捷键 VS 序列快捷键</h2>
+<div class="outline-text-2" id="text-组合快捷键-VS-序列快捷键">
 <p>
 组合快捷键位：Ctrl+C，序列快捷键：leader key + 按键，Space -&gt; C。
 </p>
@@ -101,9 +101,9 @@ Vim 有三种编辑模式：Normal，Visual，Insert。normal 对应光标的移
 </p>
 </div>
 </div>
-<div id="outline-container-org03941a3" class="outline-2">
-<h2 id="org03941a3">我的键位设置</h2>
-<div class="outline-text-2" id="text-org03941a3">
+<div id="outline-container-我的键位设置" class="outline-2">
+<h2 id="我的键位设置">我的键位设置</h2>
+<div class="outline-text-2" id="text-我的键位设置">
 <p>
 现在 vibe 这么方便了，为什么还要在这个上面花这么多心思？我觉得用键盘打字 coding 和弹吉他的感觉很像。在 Emacs 里配置这些键位对我来说，就像在调琴弦，调合成器一样。vibe 更多的是享受结果，而这些则是享受过程。
 </p>
@@ -124,9 +124,9 @@ Vim 有三种编辑模式：Normal，Visual，Insert。normal 对应光标的移
 Why emacs not vim? 只是因为更习惯 Emacs 了，这些在 vim 和 Nvim 里同样可以。
 </p>
 </div>
-<div id="outline-container-org4ec23fe" class="outline-3">
-<h3 id="org4ec23fe">General</h3>
-<div class="outline-text-3" id="text-org4ec23fe">
+<div id="outline-container-General" class="outline-3">
+<h3 id="General">General</h3>
+<div class="outline-text-3" id="text-General">
 <p>
 现在配置了 m 作为 mark 的 leader key。Emacs 里的 mark 相当于 vim 里的 visual 模式。但是 Emacs 默认的 mark 键位我很不习惯，vim 里 visual 模式快速选择 symbol，word，sentence 中英混合再加上代码又不是那么方便。把 m 绑定在了 Emacs 的 <code>mark-sexp</code> 上，现在 mm 就可以连续 mark 了。
 </p>
@@ -196,9 +196,9 @@ Vim 最核心设计的就是它的三个编辑模式，便利的移动导航是 
 </p>
 </div>
 </div>
-<div id="outline-container-orgeda1009" class="outline-3">
-<h3 id="orgeda1009">mark &amp; move</h3>
-<div class="outline-text-3" id="text-orgeda1009">
+<div id="outline-container-mark-&amp;-move" class="outline-3">
+<h3 id="mark-&amp;-move">mark &amp; move</h3>
+<div class="outline-text-3" id="text-mark-&amp;-move">
 <p>
 下面的配置包含了设定 mark 方便在代码编辑里来回跳转，defun，symbol，word 的快速复制剪切。
 </p>
@@ -280,9 +280,9 @@ Vim 最核心设计的就是它的三个编辑模式，便利的移动导航是 
 </div>
 </div>
 </div>
-<div id="outline-container-org0e130cd" class="outline-3">
-<h3 id="org0e130cd">hydra &amp; general</h3>
-<div class="outline-text-3" id="text-org0e130cd">
+<div id="outline-container-hydra-&amp;-general" class="outline-3">
+<h3 id="hydra-&amp;-general">hydra &amp; general</h3>
+<div class="outline-text-3" id="text-hydra-&amp;-general">
 <p>
 由于我使用 evil，设置 leader key 还是用的 general，但是最近把按键的设置转到了 hydra，因为它可以根据不同的 Emacs 的 major mode 显示不同的 hydra key body。同样一个触发键，在 org mode 里可以显示 org 的快捷键设置，在不同的编程语言 mode 里可以专门的快捷键。
 </p>
@@ -328,9 +328,9 @@ Vim 最核心设计的就是它的三个编辑模式，便利的移动导航是 
 </div>
 </div>
 </div>
-<div id="outline-container-org8b751e5" class="outline-3">
-<h3 id="org8b751e5">Misc</h3>
-<div class="outline-text-3" id="text-org8b751e5">
+<div id="outline-container-Misc" class="outline-3">
+<h3 id="Misc">Misc</h3>
+<div class="outline-text-3" id="text-Misc">
 <p>
 其他自定义函数在：<a href="https://github.com/VandeeFeng/emacs.d/blob/archlinux/lisp/init-custom-functions.el">https://github.com/VandeeFeng/emacs.d/blob/archlinux/lisp/init-custom-functions.el</a>
 </p>

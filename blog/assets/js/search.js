@@ -100,7 +100,9 @@ function initSearch(indexUrl) {
         }
         return nearest;
       }, null);
-      const url = header?.id ? `${post.url}#${header.id}` : post.url;
+      const url = header?.id
+        ? `${post.url}#${encodeURIComponent(header.id)}`
+        : post.url;
       const snippet = document.createElement("div");
       snippet.className = "search-result-snippet";
 
