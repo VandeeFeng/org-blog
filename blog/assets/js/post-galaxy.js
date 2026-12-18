@@ -61,6 +61,10 @@
   const scatterAngle = Math.PI / 8;
   const scatterExpansion = 0.18;
   const dustSize = 1.4;
+  const revealDuration = 1.2;
+  const orbitRevealDuration = 0.35;
+  const starRevealStart = 0.22;
+  const starRevealDuration = 0.5;
 
   const figure = document.createElement("figure");
   const plot = document.createElement("div");
@@ -124,6 +128,7 @@
         spread: 12 + 4 * weight,
         size: 3 + 0.75 * weight,
         focus: 0,
+        revealDelay: starRevealStart + index * 0.04,
       };
     }),
   );
@@ -140,6 +145,7 @@
   let selected;
   let previewBox;
   let spotlight = 0;
+  let reveal = motion.matches ? 1 : 0;
   let suppressClick = false;
 
   function newTabLink(href, text) {
@@ -160,7 +166,7 @@
     context.lineWidth = 1.25;
     context.lineCap = "round";
     context.setLineDash([0, 7]);
-    context.globalAlpha = 0.48;
+    context.globalAlpha = 0.48 * ease(reveal / orbitRevealDuration);
     for (const radius of radii) {
       const orbit = outerRadius * radius;
       context.beginPath();
@@ -171,14 +177,25 @@
     const focused = selected ?? hovered;
     context.fillStyle = "#073642";
     for (const star of stars) {
-      const { link, dust, phase, radius, spread, size, focus } = star;
+      const {
+        link,
+        dust,
+        phase,
+        radius,
+        spread,
+        size,
+        focus,
+        revealDelay,
+      } = star;
+      const starReveal = ease((reveal - revealDelay) / starRevealDuration);
       const angle = phase + rotation;
       const x = centerX + Math.cos(angle) * outerRadius * radius;
       const y = centerY + Math.sin(angle) * outerRadius * radius * tilt;
       star.x = x;
       star.y = y;
       const isFocused = star === focused;
-      const brightness = isFocused ? 1 : 1 - 0.75 * spotlight;
+      const brightness =
+        (isFocused ? 1 : 1 - 0.75 * spotlight) * starReveal;
       for (const dot of dust) {
         const distance =
           6 + dot.distance * spread * (1 + scatterExpansion * focus);
@@ -347,6 +364,7 @@
   function tick(time) {
     const elapsed = Math.min((time - (lastTime ?? time)) / 1000, 0.05);
     lastTime = time;
+    reveal = Math.min(1, reveal + elapsed / revealDuration);
     const focused = selected ?? hovered;
     if (!drag && !focused && !plot.querySelector(":focus-visible")) {
       rotation = (rotation + elapsed * orbitSpeed) % circle;
@@ -360,6 +378,11 @@
     frame = requestAnimationFrame(tick);
   }
 
+  function ease(value) {
+    const progress = Math.max(0, Math.min(1, value));
+    return progress * progress * (3 - 2 * progress);
+  }
+
   function setHover(star) {
     if (hovered === star) return;
     hovered = star;
@@ -368,6 +391,7 @@
 
   function redraw() {
     if (motion.matches) {
+      reveal = 1;
       spotlight = Number(Boolean(selected ?? hovered));
       for (const star of stars) star.focus = 0;
     }
