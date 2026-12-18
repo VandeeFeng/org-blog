@@ -279,7 +279,7 @@ tr:nth-child(even) {
   background-color: #fdf6e3;
 }
 
-#content > *:not(#search-results, .tag-galaxy) {
+#content > *:not(#search-results, .post-galaxy) {
   display: block;
 }
 
@@ -672,11 +672,11 @@ li {
   /* 调整字体大小，缩小一点 */
 }
 
-.tag-galaxy {
+.post-galaxy {
   margin: 0 0 2rem;
 }
 
-.tag-galaxy-plot {
+.post-galaxy-plot {
   position: relative;
   aspect-ratio: 8 / 5;
   overflow: hidden;
@@ -685,37 +685,40 @@ li {
   touch-action: pan-y pinch-zoom;
 }
 
-.tag-galaxy-plot:active {
+.post-galaxy-plot:active {
   cursor: grabbing;
 }
 
-.tag-galaxy canvas {
+.post-galaxy canvas {
   display: block;
   width: 100%;
   height: 100%;
 }
 
-.tag-galaxy-link,
-.tag-galaxy-posts {
+.post-galaxy-link,
+.post-galaxy-posts {
   position: absolute;
   padding: 0 4px;
 }
 
-.tag-galaxy-link {
+.post-galaxy-link {
   transform: translate(-50%, 50%);
   background: #fdf6e3;
+  border: 0;
+  color: #073642;
+  cursor: pointer;
   white-space: nowrap;
   font: 12px/1.5 monospace;
   -webkit-user-drag: none;
 }
 
-.tag-galaxy-link[aria-disabled="true"] {
+.post-galaxy-link[aria-disabled="true"] {
   color: #073642;
   cursor: default;
   transition: none;
 }
 
-.tag-galaxy-posts {
+.post-galaxy-posts {
   z-index: 2;
   box-sizing: border-box;
   width: max-content;
@@ -730,25 +733,25 @@ li {
   cursor: default;
 }
 
-.tag-galaxy-posts li {
+.post-galaxy-posts li {
   margin: 0;
   word-break: normal;
   overflow-wrap: anywhere;
 }
 
-.tag-galaxy-posts li + li {
+.post-galaxy-posts li + li {
   margin-top: 0.3em;
 }
 
 @media (max-width: 679px) {
-  .tag-galaxy {
+  .post-galaxy {
     display: none;
   }
 }
 
 @media (width > 679px) {
-  [data-tag-galaxy="pending"] #content > :is(.tags-title, .post-date, .post-title):not(#search-results),
-  #content > .tag-galaxy ~ :is(.tags-title, .post-date, .post-title):not(#search-results) {
+  [data-post-galaxy="pending"] #content > :is(.tags-title, .archive-period, .post-date, .post-title):not(#search-results),
+  #content > .post-galaxy ~ :is(.tags-title, .archive-period, .post-date, .post-title):not(#search-results) {
     display: none;
   }
 }

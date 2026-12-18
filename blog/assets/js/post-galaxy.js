@@ -1,30 +1,61 @@
 ((renderGalaxy) => {
-  const data = document.getElementById("tag-galaxy-data");
-  if (!data) return;
-
+  const script = document.currentScript;
+  const { mode } = script.dataset;
   const page = document.documentElement;
   const loadTimeout = 3000;
-  page.dataset.tagGalaxy = "pending";
+  const controller = new AbortController();
+  const ready = new Promise((resolve) => {
+    document.addEventListener("DOMContentLoaded", resolve, { once: true });
+  });
+  page.dataset.postGalaxy = "pending";
   const timeout = setTimeout(() => {
-    page.dataset.tagGalaxy = "fallback";
+    controller.abort();
+    delete page.dataset.postGalaxy;
   }, loadTimeout);
 
-  document.addEventListener(
-    "DOMContentLoaded",
-    () => {
+  fetch(new URL("../post-galaxy.json", script.src), { signal: controller.signal })
+    .then((response) => {
+      if (!response.ok) throw new Error(`Post galaxy: ${response.status}`);
+      return response.json();
+    })
+    .then(async (posts) => {
+      await ready;
+      if (!controller.signal.aborted) renderGalaxy(groupPosts(posts, mode));
+    })
+    .catch(() => {
+      // Keep the static list if the galaxy cannot load.
+    })
+    .finally(() => {
       clearTimeout(timeout);
-      try {
-        if (page.dataset.tagGalaxy === "pending") {
-          renderGalaxy(JSON.parse(data.textContent));
-        }
-      } finally {
-        delete page.dataset.tagGalaxy;
+      delete page.dataset.postGalaxy;
+    });
+
+  function groupPosts(posts, mode) {
+    const byTag = mode === "tags";
+    const groups = new Map();
+    // Preserve the publishing index's newest-first order.
+    for (const post of posts) {
+      const names = byTag ? post.tags : [halfYearLabel(post.date)];
+      for (const name of names) {
+        if (!groups.has(name)) groups.set(name, []);
+        groups.get(name).push(post);
       }
-    },
-    { once: true },
-  );
-})(function renderGalaxy(tags) {
-  if (!tags.length) return;
+    }
+    const names = [...groups.keys()];
+    if (byTag) names.sort();
+    return names.map((name) => ({
+      name,
+      href: byTag ? `tag-${encodeURIComponent(name)}.html` : null,
+      posts: groups.get(name),
+    }));
+  }
+
+  function halfYearLabel(date) {
+    const [year, month] = date.split("-");
+    return `${year} ${Number(month) <= 6 ? "↑" : "↓"}`;
+  }
+})(function renderGalaxy(entries) {
+  if (!entries.length) return;
 
   const circle = 2 * Math.PI;
   const scatterAngle = Math.PI / 8;
@@ -37,20 +68,29 @@
   const context = canvas.getContext("2d");
   if (!context) return;
 
-  figure.className = "tag-galaxy";
-  plot.className = "tag-galaxy-plot";
+  figure.className = "post-galaxy";
+  plot.className = "post-galaxy-plot";
   canvas.setAttribute("aria-hidden", "true");
 
   const preview = document.createElement("ul");
-  preview.className = "tag-galaxy-posts";
+  preview.className = "post-galaxy-posts";
   preview.hidden = true;
   plot.append(canvas, preview);
   figure.append(plot);
 
-  const tagsByCount = new Map();
-  for (const { name, href: tagHref, count, posts } of tags) {
-    const link = newTabLink(tagHref, `${name} · ${count}`);
-    link.className = "tag-galaxy-link";
+  const postsPerTier = 3;
+  const entriesByTier = new Map();
+  for (const { name, href, posts } of entries) {
+    const count = posts.length;
+    const tier = Math.ceil(count / postsPerTier);
+    const text = `${name} · ${count}`;
+    const link = href ? newTabLink(href, text) : document.createElement("button");
+    if (!href) {
+      link.type = "button";
+      link.textContent = text;
+      link.setAttribute("aria-expanded", "false");
+    }
+    link.className = "post-galaxy-link";
     plot.append(link);
 
     const dust = Array.from(
@@ -62,32 +102,31 @@
         opacity: 0.2 + Math.random() * 0.5,
       }),
     );
-    if (!tagsByCount.has(count)) tagsByCount.set(count, []);
-    tagsByCount.get(count).push({ link, tagHref, dust, posts });
+    if (!entriesByTier.has(tier)) entriesByTier.set(tier, []);
+    entriesByTier.get(tier).push({ link, href, dust, posts });
   }
-  document.querySelector("#content > .title").after(figure);
 
   const tilt = 0.53;
   const orbitSpeed = circle / 170;
   const dragSpeed = 0.009;
   const dragThreshold = 5;
   const hoverResponse = 12;
-  const groups = [...tagsByCount].sort(([a], [b]) => b - a);
-  const ringSteps = Math.max(1, groups.length - 1);
-  const radii = groups.map((_, ring) => 0.22 + 0.78 * (ring / ringSteps));
-  const stars = groups.flatMap(([count, members], ring) => {
-    const weight = Math.sqrt(count);
-    const spread = 12 + 4 * weight;
-    const size = 3 + 0.75 * weight;
-    return members.map((tag, index) => ({
-      ...tag,
-      radius: radii[ring],
-      phase: circle * (index / members.length + ring * 0.382),
-      spread,
-      size,
-      focus: 0,
-    }));
-  });
+  const tiers = [...entriesByTier].sort(([a], [b]) => b - a);
+  const ringSteps = Math.max(1, tiers.length - 1);
+  const radii = tiers.map((_, ring) => 0.22 + 0.78 * (ring / ringSteps));
+  const stars = tiers.flatMap(([, members], ring) =>
+    members.map((member, index) => {
+      const weight = Math.sqrt(member.posts.length);
+      return {
+        ...member,
+        radius: radii[ring],
+        phase: circle * (index / members.length + ring * 0.382),
+        spread: 12 + 4 * weight,
+        size: 3 + 0.75 * weight,
+        focus: 0,
+      };
+    }),
+  );
 
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let width = 0;
@@ -263,13 +302,16 @@
     preview.hidden = !star;
     previewBox = undefined;
     for (const candidate of stars) {
-      const { link, tagHref } = candidate;
-      if (star && candidate !== star) {
+      const { link, href } = candidate;
+      const disabled = star && candidate !== star;
+      if (disabled) link.setAttribute("aria-disabled", "true");
+      else link.removeAttribute("aria-disabled");
+      if (!href) {
+        link.setAttribute("aria-expanded", String(candidate === star));
+      } else if (disabled) {
         link.removeAttribute("href");
-        link.setAttribute("aria-disabled", "true");
-      } else if (link.hasAttribute("aria-disabled")) {
-        link.href = tagHref;
-        link.removeAttribute("aria-disabled");
+      } else {
+        link.href = href;
       }
       if (!star) link.style.visibility = "";
     }
@@ -388,7 +430,7 @@
       if (preview.contains(event.target)) {
         setHover(undefined);
       } else {
-        const link = event.target.closest(".tag-galaxy-link");
+        const link = event.target.closest(".post-galaxy-link");
         setHover(link ? stars.find((star) => star.link === link) : starAt(event));
       }
       return;
@@ -413,10 +455,12 @@
       suppressClick = false;
       return;
     }
-    if (
-      !event.detail || preview.contains(event.target) || event.target.closest("a")
-    ) return;
-    const star = starAt(event);
+    if (preview.contains(event.target) || event.target.closest("a")) return;
+    const button = event.target.closest("button");
+    if (button?.hasAttribute("aria-disabled") || (!button && !event.detail)) return;
+    const star = button ? stars.find(({ link }) => link === button) : starAt(event);
     showPreview(star === selected ? undefined : star);
   });
+
+  document.querySelector("#content > .title").after(figure);
 });
