@@ -1,6 +1,6 @@
 ((renderGalaxy) => {
-  const tagsUrl = new URL("../../tags.html", document.currentScript.src);
-  if (location.pathname !== tagsUrl.pathname) return;
+  const data = document.getElementById("tag-galaxy-data");
+  if (!data) return;
 
   const page = document.documentElement;
   const loadTimeout = 3000;
@@ -14,20 +14,22 @@
     () => {
       clearTimeout(timeout);
       try {
-        if (page.dataset.tagGalaxy === "pending") renderGalaxy();
+        if (page.dataset.tagGalaxy === "pending") {
+          renderGalaxy(JSON.parse(data.textContent));
+        }
       } finally {
         delete page.dataset.tagGalaxy;
       }
     },
     { once: true },
   );
-})(function renderGalaxy() {
+})(function renderGalaxy(tags) {
+  if (!tags.length) return;
+
   const circle = 2 * Math.PI;
   const scatterAngle = Math.PI / 8;
   const scatterExpansion = 0.18;
   const dustSize = 1.4;
-  const headings = document.querySelectorAll("#content > .tags-title");
-  if (!headings.length) return;
 
   const figure = document.createElement("figure");
   const plot = document.createElement("div");
@@ -46,24 +48,7 @@
   figure.append(plot);
 
   const tagsByCount = new Map();
-  for (const heading of headings) {
-    const name = heading.textContent.match(/"([^"]+)"/)?.[1];
-    if (!name) continue;
-
-    const posts = [];
-    for (
-      let post = heading.nextElementSibling;
-      post && !post.classList.contains("tags-title");
-      post = post.nextElementSibling
-    ) {
-      if (!post.classList.contains("post-title")) continue;
-      const article = post.querySelector("a[href]");
-      if (article) posts.push(article);
-    }
-    const count = posts.length;
-    if (!count) continue;
-
-    const tagHref = `tag-${encodeURIComponent(name)}.html`;
+  for (const { name, href: tagHref, count, posts } of tags) {
     const link = newTabLink(tagHref, `${name} · ${count}`);
     link.className = "tag-galaxy-link";
     plot.append(link);
@@ -80,8 +65,7 @@
     if (!tagsByCount.has(count)) tagsByCount.set(count, []);
     tagsByCount.get(count).push({ link, tagHref, dust, posts });
   }
-  if (!tagsByCount.size) return;
-  headings[0].before(figure);
+  document.querySelector("#content > .title").after(figure);
 
   const tilt = 0.53;
   const orbitSpeed = circle / 170;
@@ -290,9 +274,9 @@
       if (!star) link.style.visibility = "";
     }
     if (star) {
-      const items = star.posts.map((article) => {
+      const items = star.posts.map(({ href, title }) => {
         const item = document.createElement("li");
-        item.append(newTabLink(article.href, article.textContent));
+        item.append(newTabLink(href, title));
         return item;
       });
       preview.replaceChildren(...items);
