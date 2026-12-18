@@ -67,6 +67,10 @@
     }
   }
 
+  if (document.querySelector("#content > .tags-title")) {
+    loadScript(new URL("tag-galaxy.js", scriptBase).href).catch(reportLoadError);
+  }
+
   const input = document.querySelector("#search-input");
   if (!input) return;
 
